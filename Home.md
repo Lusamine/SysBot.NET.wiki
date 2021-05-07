@@ -14,5 +14,5 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 ### Unusual Routines
 - **MotostokeGym**: For the three scripted encounters in the Motostoke Gym challenge. Presses UP, then checks the encounter. Obviously, you need to save below the Pokémon.
 - **Eldegoss**: For the Route 5 Eldegoss encounter. Walks right and then waits for Eldegoss to float into you.
-![2021043000505101-B8FAEF4816CAC2B76D11869B05CA7601 mp4_snapshot_00 00 827](https://user-images.githubusercontent.com/30205550/117310474-ec48bb80-ae48-11eb-8c79-b9ceb3f9bbd1.jpg)  
-Best location to stand is just to the left of the 3rd post from the right while on the bike.  
+![eldegossposition](https://user-images.githubusercontent.com/30205550/117444804-9256fd00-aeff-11eb-8f94-61f15ff15657.png)    
+Best location to stand is just to the left of the 3rd post from the right below the line in the road while on the bike.  
