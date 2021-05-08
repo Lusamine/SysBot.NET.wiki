@@ -27,7 +27,7 @@ Best location to stand is just to the left of the 3rd post from the right below 
 This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method.
 
 ### General Setup
-- If your lead Pokémon has high friendship, is a shiny Pokémon, or has a loud ability, you are going to be slow, and this will be a self-inflicted wound.
+- If your party Pokémon have high friendship or your lead Pokémon is a shiny Pokémon with a loud ability, you are going to be slow, and this will be a self-inflicted wound. Handle these before trying to run the bot.
 - You need to despawn the Pokémon of interest and save on top of the spawn.
     - Ideal camping spot for Galarian Articuno is [here](https://twitter.com/Sibuna_Switch/status/1375973653582639106).
     - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/Sibuna_Switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
