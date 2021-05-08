@@ -30,5 +30,5 @@ This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Ar
 - First Pokémon in your party should have 160 friendship or less. Any higher and it will move in battle or hog the screen in camp, slowing you down.
 - You need to despawn the Pokémon of interest and save on top of the spawn.
     - Ideal camping spot for Galarian Articuno is [here](https://twitter.com/Sibuna_Switch/status/1375973653582639106).
-    - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/sibuna_switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
+    - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/Sibuna_Switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
 - Move the Camp button to the first button in your X menu. Buttons can be swapped by pressing Y.
