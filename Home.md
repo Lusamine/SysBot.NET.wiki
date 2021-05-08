@@ -1,9 +1,14 @@
 # Moar EncounterBots  
-Working Proof-of-Concept for a bot that checks any encounter that requires resetting the game.
+Working Proof-of-Concept for extra bots that shiny hunt or mark for specific encounters in game.
 
 See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterbots).
 
 Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
+
+Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
+
+## Reset Bot  
+These are all routines that rely on resetting the game.
 
 ### Common Routines  
 - **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot. You must have a full party.
@@ -16,3 +21,14 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 - **Eldegoss**: For the Route 5 Eldegoss encounter. Walks right and then waits for Eldegoss to float into you.
 ![eldegossposition](https://user-images.githubusercontent.com/30205550/117444804-9256fd00-aeff-11eb-8f94-61f15ff15657.png)    
 Best location to stand is just to the left of the 3rd post from the right below the line in the road while on the bike.  
+
+
+## Camping Bot  
+This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method.
+
+### General Setup
+- First Pokémon in your party should have 160 friendship or less. Any higher and it will move in battle or hog the screen in camp, slowing you down.
+- You need to despawn the Pokémon of interest and save on top of the spawn.
+    - Ideal camping spot for Galarian Articuno is [here](https://twitter.com/Sibuna_Switch/status/1375973653582639106).
+    - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/sibuna_switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
+- Move the Camp button to the first button in your X menu. Buttons can be swapped by pressing Y.
