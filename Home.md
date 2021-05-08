@@ -8,7 +8,7 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
 ## Reset Bot  
-These are all routines that rely on resetting the game.
+These are all routines that rely on resetting the game. Since the game is closed, you will need the latest version of ldn_mitm.
 
 ### Common Routines  
 - **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot. You must have a full party.
