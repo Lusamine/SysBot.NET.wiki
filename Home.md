@@ -11,7 +11,7 @@ Every millisecond counts. If you find a way to make any of these routines faster
 These are all routines that rely on resetting the game. Since the game is closed, you will need the latest version of ldn_mitm.
 
 ### Common Routines  
-- **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot. You must have a full party.
+- **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot, and if you are receiving a gift, leave it empty. You must have a full party.
 - **Reset**: Presses A until a wild encounter. Use this for any Regi not named Regigigas, tree encounters, "strong spawns" (look up how to despawn and date skip), or that Impidimp in Glimwood Tangle.
 - **Regigigas**: Reset mode but for Regigigas only.
 - **Eternatus**: Same as on the official wiki.
