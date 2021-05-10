@@ -24,7 +24,7 @@ Best location to stand is just to the left of the 3rd post from the right below 
 
 
 ## Camping Bot  
-This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method. You'll also need ldn_mitm for this if you give it any chance to reboot your game.
+This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method. You'll also need ldn_mitm for this if you give it any chance to reboot your game.
 
 ### General Setup
 - If your party Pokémon have high friendship or your lead Pokémon is shiny with a loud ability, you are going to be slow and the bot will probably fumble and fail. This is called a self-inflicted wound. Handle these issues before trying to run the bot.
