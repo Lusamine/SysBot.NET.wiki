@@ -8,7 +8,7 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
 ## Reset Bot  
-These are all routines that rely on resetting the game. Since the game is closed, you will need the latest version of ldn_mitm.
+These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
 
 ### Common Routines  
 - **Gift**: Any encounter where an NPC gives you a Pokémon or trades you a Pokémon. This checks for Box 1, Slot 1 to change, so if you are trading, put the Pokémon you want to trade in that slot, and if you are receiving a gift, leave it empty. You must have a full party.
@@ -24,7 +24,7 @@ Best location to stand is just to the left of the 3rd post from the right below 
 
 
 ## Camping Bot  
-This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method.
+This is for the Swords of Justice, Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method. You'll also need ldn_mitm for this if you give it any chance to reboot your game.
 
 ### General Setup
 - If your party Pokémon have high friendship or your lead Pokémon is shiny with a loud ability, you are going to be slow and the bot will probably fumble and fail. This is called a self-inflicted wound. Handle these issues before trying to run the bot.
