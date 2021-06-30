@@ -33,3 +33,11 @@ This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian bird
     - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/Sibuna_Switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
     - Some people have camped Galarian Zapdos very, very carefully. [This](https://twitter.com/Sibuna_Switch/status/1360444834046218245) might work, but it's very finicky.
 - Move the Camp button to the first button in your X menu. Buttons can be swapped by pressing Y.
+
+## Tea Smasher  
+Based on the mechanic where [SWSH stores the species/form of the last KO'd Pokémon](https://twitter.com/Sibuna_Switch/status/1409672887028490240) and has an increased rate of spawning a new one on the next spawn. Refer to [this post](https://twitter.com/Sibuna_Switch/status/1409688997790507011) about the hunting method we are using. This bot will continue to KO Sinistea-1 until something else spawns.
+
+### General Setup  
+- You must find an Authentic Sinistea and save beside it. This bot is configured for this location specifically:
+![image](https://user-images.githubusercontent.com/30205550/123964768-6abd6780-d979-11eb-95c8-6d5c7b1e6b94.png)
+- Your first Pokémon's first move should be strong enough to KO Sinistea. Don't forget that Sinistea knows Memento here, so having a move to prevent that is a good idea.
