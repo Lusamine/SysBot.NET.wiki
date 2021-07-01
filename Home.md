@@ -42,3 +42,4 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 ![image](https://user-images.githubusercontent.com/30205550/123964768-6abd6780-d979-11eb-95c8-6d5c7b1e6b94.png)
 - Your first Pokémon's first move should be strong enough to KO Sinistea. Don't forget that Sinistea knows Memento here.
 - Don't walk around with your Pokémon in the Crown Tundra. This disrupts last spawn detection.
+- Spraying a Max Repel can eliminate hidden Pokémon interference. This method doesn't work on hidden Pokémon, but one of them spawning can use up the stored bonus regardless.
