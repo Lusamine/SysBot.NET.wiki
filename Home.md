@@ -7,6 +7,8 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
+If you are using any bot that goes into battle/camp and your party Pokémon have high friendship, your lead Pokémon is shiny with a loud ability, or you have animations on for some godforsaken reason, you are going to be slow and the bot will probably fumble and fail. **This is called a self-inflicted wound.** Handle these issues before trying to run the bot.
+
 ## Reset Bot  
 These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
 
@@ -27,7 +29,6 @@ Best location to stand is just to the left of the 3rd post from the right below 
 This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method. You'll also need ldn_mitm for this if you give it any chance to reboot your game.
 
 ### General Setup
-- If your party Pokémon have high friendship or your lead Pokémon is shiny with a loud ability, you are going to be slow and the bot will probably fumble and fail. This is called a self-inflicted wound. Handle these issues before trying to run the bot.
 - You need to despawn the Pokémon of interest and save on top of the spawn.
     - Ideal camping spot for Galarian Articuno is [here](https://twitter.com/Sibuna_Switch/status/1375973653582639106).
     - Ideal camping spot for Galarian Moltres is [here](https://twitter.com/Sibuna_Switch/status/1326256818050502661). You don't need to be on top of the spawn in this case.
