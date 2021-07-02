@@ -39,8 +39,9 @@ This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian bird
 Based on the mechanic where [SWSH stores the species/form of the last KO'd Pokémon](https://twitter.com/Sibuna_Switch/status/1409672887028490240) and has an increased rate of spawning a new one on the next spawn. Refer to [this post](https://twitter.com/Sibuna_Switch/status/1409688997790507011) about the hunting method we are using. This bot will continue to KO Sinistea-1 until something else spawns, which triggers a game reset. This means you need ldn_mitm.
 
 ### General Setup  
-- You must find an Authentic Sinistea and save beside it. This bot is configured for this location specifically:
+- You must find an Authentic Sinistea and save beside it. This bot is configured for this location specifically:  
 ![image](https://user-images.githubusercontent.com/30205550/123964768-6abd6780-d979-11eb-95c8-6d5c7b1e6b94.png)
+- Each loop should look like [this video](https://imgur.com/lGLHihi). Reposition until you get this motion each time.
 - Your first Pokémon's first move should be strong enough to KO Sinistea. Don't forget that Sinistea knows Memento here.
 - Don't walk around with your Pokémon in the Crown Tundra. This disrupts last spawn detection.
 - Spraying a Max Repel can eliminate hidden Pokémon interference. This method doesn't work on hidden Pokémon, but one of them spawning can use up the stored bonus regardless.
