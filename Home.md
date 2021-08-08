@@ -53,5 +53,5 @@ Fishes for a Pokémon at any ripple in the water. All you need to do is stand wi
 
 # Additional Features
 Some bonus features not in the official bot include:
-- **Unwanted Marks**: You can specify exactly which marks to ignore under Stop Conditions. This should be a list of Mark names separated by commas like `Fishing Mark, Uncommon Mark, Dawn Mark`. Restart the program after adding your settings.
+- **Unwanted Marks**: You can specify marks to ignore under Stop Conditions. This should be a case-sensitive list of Mark names separated by commas like `Fishing Mark, Uncommon Mark, Dawn Mark`. Restart the program after adding your settings.
 - **Report Marks**: Encounter reporting has been slightly modified to output the Mark a Pokémon has.
