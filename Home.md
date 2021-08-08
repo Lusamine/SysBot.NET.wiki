@@ -9,11 +9,6 @@ Every millisecond counts. If you find a way to make any of these routines faster
 
 If you are using any bot that goes into battle/camp and your party Pokémon have high friendship, your lead Pokémon is shiny with a loud ability, or you have animations on for some godforsaken reason, you are going to be slow and the bot will probably fumble and fail. **This is called a self-inflicted wound.** Handle these issues before trying to run the bot.
 
-# Additional Features
-Some bonus features not in the official bot include:
-- **Unwanted Marks**: You can specify exactly which marks to ignore under Stop Conditions. This should be a list of Mark names separated by commas with no spaces like `Fishing Mark,Uncommon Mark,Dawn Mark`. Restart the program after adding your settings.
-- **Report Marks**: Encounter reporting has been slightly modified to output the Mark a Pokémon has.
-
 ## Reset Bot  
 These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
 
@@ -54,3 +49,9 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 
 ## Fishing Bot  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
+
+
+# Additional Features
+Some bonus features not in the official bot include:
+- **Unwanted Marks**: You can specify exactly which marks to ignore under Stop Conditions. This should be a list of Mark names separated by commas with no spaces like `Fishing Mark,Uncommon Mark,Dawn Mark`. Restart the program after adding your settings.
+- **Report Marks**: Encounter reporting has been slightly modified to output the Mark a Pokémon has.
