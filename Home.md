@@ -11,7 +11,7 @@ If you are using any bot that goes into battle/camp and your party Pokémon have
 
 # Additional Features
 Some bonus features not in the official bot include:
-- **Unwanted Marks**: You can specify exactly which marks to ignore under Stop Conditions. This should be a list of Mark names separated by commas with no spaces like `Fishing Mark,Uncommon Mark,Dawn Mark`.
+- **Unwanted Marks**: You can specify exactly which marks to ignore under Stop Conditions. This should be a list of Mark names separated by commas with no spaces like `Fishing Mark,Uncommon Mark,Dawn Mark`. Restart the program after adding your settings.
 - **Report Marks**: Encounter reporting has been slightly modified to output the Mark a Pokémon has.
 
 ## Reset Bot  
