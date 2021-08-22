@@ -50,6 +50,8 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 ## Fishing Bot  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
 
+It would be trivial to convert this into a chain fishing bot, but I guarantee you the results are not worth it.
+
 
 # Additional Features
 Some bonus features not in the official bot include:
