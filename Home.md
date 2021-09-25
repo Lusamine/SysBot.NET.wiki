@@ -1,5 +1,5 @@
 # Moar EncounterBots  
-Working Proof-of-Concept for extra bots that shiny hunt or mark for specific encounters in game.
+Working Proof-of-Concept for extra bots that shiny hunt or mark hunt for specific encounters in game.
 
 See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterbots).
 
