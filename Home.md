@@ -51,4 +51,3 @@ It would be trivial to convert this into a chain fishing bot that KO's every Pok
 # Additional Features
 Some bonus features not in the official bot include:
 - **Unwanted Marks**: You can specify marks to ignore under Stop Conditions. This should be a case-sensitive list of Mark names separated by commas like `Fishing Mark, Uncommon Mark, Dawn Mark`. Restart the program after adding your settings.
-- **Report Marks**: Encounter reporting has been slightly modified to output the Mark a Pokémon has.
