@@ -4,7 +4,7 @@ Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.
 
 If you are using any bot that goes into battle/camp and your party Pokémon have high friendship, your lead Pokémon is shiny with a loud ability, or you have animations on for some godforsaken reason, you are going to be slow and the bot will probably fumble and fail. **This is called a self-inflicted wound.** Handle these issues before trying to run the bot.
 
-## Reset Bot  
+## Reset Bot (EncBotReset)  
 These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
 
 ### Routines  
@@ -14,7 +14,7 @@ These are all routines that rely on resetting the game. Since the game is closed
 Best location to stand is just to the left of the 3rd post from the right below the line in the road while on the bike.  
 
 
-## Camping Bot  
+## Camping Bot (EncBotCamp)  
 This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian birds (Moltres/Articuno) which respawn upon entering and leaving camp. Galarian Birds are not guaranteed respawn, so if you fail to enter battle, the bot will reset the game. See this [demonstration video](https://twitter.com/Sibuna_Switch/status/1320743068832833536) for this method. You'll also need ldn_mitm for this if you give it any chance to reboot your game.
 
 ### General Setup
@@ -24,7 +24,7 @@ This is for the Swords of Justice (not Keldeo), Spiritomb, and the Galarian bird
     - Some people have camped Galarian Zapdos very, very carefully. [This](https://twitter.com/Sibuna_Switch/status/1360444834046218245) might work, but it's very finicky.
 - Move the Camp button to the first button in your X menu. Buttons can be swapped by pressing Y.
 
-## Tea Smasher  
+## Tea Smasher (EncBotTeaSmash)  
 Based on the mechanic where [SWSH stores the species/form of the last KO'd Pokémon](https://twitter.com/Sibuna_Switch/status/1409672887028490240) and has an increased rate of spawning a new one on the next spawn. Refer to [this post](https://twitter.com/Sibuna_Switch/status/1409688997790507011) about the hunting method we are using. This bot will continue to KO Sinistea-1 until something else spawns, which triggers a game reset. This means you need ldn_mitm.
 
 ### General Setup  
@@ -37,7 +37,7 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 - If you get attacked by Nidoran, it's worth despawning them and letting something more docile spawn.
 - If Sinistea is reported as the Pokémon that is found when a streak breaks, it is phony. Note that the code checks both species and form.
 
-## Fishing Bot  
+## Fishing Bot (EncBotFish)  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
 
 It would be trivial to convert this into a chain fishing bot that KO's every Pokémon, but I guarantee you the results are not worth it.
