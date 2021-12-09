@@ -1,10 +1,10 @@
 Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
 
 ## TID RNG Bot  
-These are all routines that rely on resetting the game. Since the game is closed and reopened, you will need the latest version of ldn_mitm.
+This bot checks the game's main RNG for a desired TID and then advances for it. You will need to have no save data and start it on the language selection screen when you first launch the game.
 
-### Routines  
-- **Gift**, **Reset**, **Regigigas**, **Eternatus**, and **MotostokeGym** are now on the official Wiki.
-- **Eldegoss**: For the Route 5 Eldegoss encounter. Walks right and then waits for Eldegoss to float into you.
-![eldegossposition](https://user-images.githubusercontent.com/30205550/117444804-9256fd00-aeff-11eb-8f94-61f15ff15657.png)    
-Best location to stand is just to the left of the 3rd post from the right below the line in the road while on the bike.  
+Once a match is found, the bot will advance until it is within 100 frames of the target TID, then minimize the game by clicking HOME.
+
+### Settings  
+- **Encounter > BSTIDAdvances**: Set how far you want the bot to search for a TID. It takes about 8 hours to advance 22000 frames.
+- **StopConditions > TargetTIDBS**: List of TIDs to look for separated by commas. Use the full 6-digit TID, e.g. `010101, 000666, 987354`.
