@@ -1,5 +1,3 @@
-# Brilliant Diamond / Shining Pearl EncounterBots  
-
 Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
