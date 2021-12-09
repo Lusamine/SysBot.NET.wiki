@@ -1,4 +1,3 @@
-# Sword/Shield EncounterBots  
 Working Proof-of-Concept for extra bots that shiny hunt or mark hunt for specific encounters in game.
 
 Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
