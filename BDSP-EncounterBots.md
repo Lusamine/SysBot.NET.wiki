@@ -1,4 +1,4 @@
-## TID RNG Bot  
+## TID RNG Bot (EncBotTIDBS)  
 This bot checks the game's main RNG for a desired TID and then advances for it. You will need to have no save data and start it on the language selection screen when you first launch the game.
 
 Once a match is found, the bot will advance until it is within 100 frames of the target TID, then minimize the game by clicking HOME.
