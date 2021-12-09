@@ -5,4 +5,6 @@ See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterb
 
 You'll need to compile the program yourself. Since it's open source, it's also free for you to make changes.
 
+Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
+
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
