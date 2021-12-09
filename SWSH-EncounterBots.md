@@ -1,11 +1,7 @@
 # Sword/Shield EncounterBots  
 Working Proof-of-Concept for extra bots that shiny hunt or mark hunt for specific encounters in game.
 
-See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterbots).
-
 Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
-
-Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
 If you are using any bot that goes into battle/camp and your party Pokémon have high friendship, your lead Pokémon is shiny with a loud ability, or you have animations on for some godforsaken reason, you are going to be slow and the bot will probably fumble and fail. **This is called a self-inflicted wound.** Handle these issues before trying to run the bot.
 
