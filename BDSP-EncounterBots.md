@@ -1,5 +1,3 @@
-Everything on the official SysBot.NET wiki about [Encounter Bot](https://github.com/kwsch/SysBot.NET/wiki/Encounter-Bot) applies.
-
 ## TID RNG Bot  
 This bot checks the game's main RNG for a desired TID and then advances for it. You will need to have no save data and start it on the language selection screen when you first launch the game.
 
