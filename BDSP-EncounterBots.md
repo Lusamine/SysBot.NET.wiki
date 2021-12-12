@@ -1,3 +1,5 @@
+Random encountering is silly when RNG abuse exists, so these bots will be tools to facilitate that. I don't write the guides for RNG abuse and what I'm doing is probably not The Official Method, so I leave that up to you to determine.
+
 ## TID RNG Bot (EncBotTIDBS)  
 This bot resets the game and checks the game's main RNG for a desired TID, then advances for it. You will need to have no save data and start it on the language selection screen when you first launch the game.
 
