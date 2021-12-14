@@ -7,8 +7,10 @@ Once a match is found, the bot will advance until it is within 100 frames of the
 
 It assumes that you want the first language on the screen. If this isn't true, edit the keypresses before compiling.
 
+![image](https://user-images.githubusercontent.com/30205550/146030529-43dda781-f926-4fe2-9dce-a239c158524c.png)
+
 ### Settings  
-- **Encounter > TIDAdvancesBS**: Set how far you want the bot to search for a TID. It takes about 8 hours to advance 22000 frames.
+- **Encounter > TIDAdvancesBS**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
 - **StopConditions > TargetTIDBS**: List of TIDs to look for separated by commas. Use the full 6-digit TID, e.g. `010101, 000666, 987354`.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
