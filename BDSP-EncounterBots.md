@@ -16,6 +16,8 @@ It assumes that you want the first language on the screen. If this isn't true, e
 ## CopySeed Bot (EncBotCopySeedBS)  
 Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
 
+Attaching controllers clicks A, so if your game is minimized, hover over a different game to avoid resuming.
+
 64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
 
 ### Settings  
