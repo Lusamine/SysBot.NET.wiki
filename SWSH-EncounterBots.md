@@ -49,4 +49,4 @@ Tool for the lazy. Clicking Start copies the global RNG state to clipboard and o
 64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
 
 ### Settings  
-- **Encounter > CopySeedMode**: Changes the output to be one 128-bit values, two 64-bit values, or 4 32-bit values.
+- **Encounter > CopySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
