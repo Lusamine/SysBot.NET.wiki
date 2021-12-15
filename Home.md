@@ -8,3 +8,5 @@ You'll need to compile the program yourself. Since it's open source, it's also f
 Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
+
+This is a fork, so support is _not_ provided on the official server. Please do not ask for assistance on PKHeX Development Projects.
