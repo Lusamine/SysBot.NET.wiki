@@ -43,10 +43,10 @@ Fishes for a Pokémon at any ripple in the water. All you need to do is stand wi
 It would be trivial to convert this into a chain fishing bot that KO's every Pokémon, but I guarantee you the results are not worth it.
 
 
-## CopySeed Bot (EncBotCopySeedBS)  
+## CopySeed Bot (EncBotCopySeed)  
 Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
 
 64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
 
 ### Settings  
-- **EncounterRNGBS > CopySeedMode**: Changes the output to be one 128-bit values, two 64-bit values, or 4 32-bit values.
+- **Encounter > CopySeedMode**: Changes the output to be one 128-bit values, two 64-bit values, or 4 32-bit values.
