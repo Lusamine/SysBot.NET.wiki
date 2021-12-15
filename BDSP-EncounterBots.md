@@ -3,15 +3,23 @@ Random encountering is silly when RNG abuse exists, so these bots will be tools 
 ## TID RNG Bot (EncBotTIDBS)  
 This bot resets the game and checks the game's main RNG for a desired TID, then advances for it. You should have no save data and start it on the language selection screen when you first launch the game.
 
-Once a match is found, the bot will advance until it is within 100 frames of the target TID, then minimize the game by clicking HOME. You can then perform the remaining advances and select your character to complete the TID RNG yourself.
+Once a match is found, the bot will advance until it is within 15 frames of the target TID, then minimize the game by clicking HOME. You can then perform the remaining advances and select your character to complete the TID RNG yourself.
 
 It assumes that you want the first language on the screen. If this isn't true, edit the keypresses before compiling.
 
 ![image](https://user-images.githubusercontent.com/30205550/146030529-43dda781-f926-4fe2-9dce-a239c158524c.png)
 
 ### Settings  
-- **Encounter > TIDAdvancesBS**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
+- **EncounterRNGBS > MaxTIDAdvances**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
 - **StopConditions > TargetTIDBS**: List of TIDs to look for separated by commas. Use the full 6-digit TID, e.g. `010101, 000666, 987354`.
+
+## CopySeed Bot (EncBotCopySeedBS)  
+Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
+
+64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
+
+### Settings  
+- **EncounterRNGBS > CopySeedMode**: Changes the output to be one 128-bit values, two 64-bit values, or 4 32-bit values.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
 Used for research. Prints the character's current zoneID continuously.
