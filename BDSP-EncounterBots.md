@@ -20,7 +20,7 @@ Attaching controllers clicks A, so if your game is minimized, hover over a diffe
 
 - 128-bit output is directly from RAM.
 - 64-bit output is in the order s0, s1. It is directly read from RAM.
-- 64-bit PokeFinder is in the order s0-s1, s2-s3 using the CaptureSight seeds. It is used exclusively by PokeFinder.
+- 64-bit PokeFinder is in the order s0-s1, s2-s3 using the CaptureSight seeds. It is used specifically by PokeFinder.
 - 32-bit output is in the order s0, s1, s2, s3, same as CaptureSight output.
 
 ### Settings  
