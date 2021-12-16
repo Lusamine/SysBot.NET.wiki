@@ -42,11 +42,15 @@ Fishes for a Pokémon at any ripple in the water. All you need to do is stand wi
 
 It would be trivial to convert this into a chain fishing bot that KO's every Pokémon, but I guarantee you the results are not worth it.
 
-
 ## CopySeed Bot (EncBotCopySeed)  
 Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
 
-64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
+Attaching controllers clicks A, so if your game is minimized, hover over a different game to avoid resuming.
+
+- 128-bit output is directly from RAM.
+- 64-bit output is in the order s0, s1. It is directly read from RAM.
+- 64-bit PokeFinder is in the order s0-s1, s2-s3 using the CaptureSight seeds. It is used specifically by PokeFinder.
+- 32-bit output is in the order s0, s1, s2, s3, same as CaptureSight output.
 
 ### Settings  
 - **Encounter > CopySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
