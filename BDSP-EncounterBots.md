@@ -18,7 +18,10 @@ Tool for the lazy. Clicking Start copies the global RNG state to clipboard and o
 
 Attaching controllers clicks A, so if your game is minimized, hover over a different game to avoid resuming.
 
-64-bit output is in the order s0, s1. 32-bit output is in the order s0, s1, s2, s3.
+- 128-bit output is directly from RAM.
+- 64-bit output is in the order s0, s1. It is directly read from RAM.
+- 64-bit PokeFinder is in the order s0-s1, s2-s3 using the CaptureSight seeds. It is used exclusively by PokeFinder.
+- 32-bit output is in the order s0, s1, s2, s3, same as CaptureSight output.
 
 ### Settings  
 - **EncounterRNGBS > CopySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
