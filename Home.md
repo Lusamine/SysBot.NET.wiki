@@ -9,4 +9,4 @@ Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kw
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
-This is a fork, so support is _not_ provided on the official server, PKHeX Development Projects.
+This is a fork, so support is _not_ provided on the official server, PKHeX Development Projects. Even if I maintain SysBot.NET for the public, nobody there should be expected to provide support for my personal code that is hidden on a branch on a fork.
