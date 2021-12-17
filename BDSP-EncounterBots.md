@@ -14,6 +14,7 @@ It assumes that you want the first language on the screen. If this isn't true, e
 ### Settings  
 - **EncounterRNGBS > MaxTIDAdvances**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
 - **StopConditions > TargetTIDBS**: List of TIDs to look for separated by commas. Use the full 6-digit TID, e.g. `010101, 000666, 987354`.
+- **EncounterRNGBS > DisplaySeedMode**: Changes the final output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
 ## CopySeed Bot (EncBotCopySeedBS)  
 Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
