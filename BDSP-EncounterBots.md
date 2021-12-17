@@ -9,7 +9,7 @@ Once a match is found, the bot will advance until it is within 15 frames of the 
 
 It assumes that you want the first language on the screen. If this isn't true, edit the keypresses before compiling.
 
-![image](https://user-images.githubusercontent.com/30205550/146030529-43dda781-f926-4fe2-9dce-a239c158524c.png)
+![image](https://user-images.githubusercontent.com/30205550/146559007-805fe72f-18b2-4fe3-8449-07f1b6874e3e.png)
 
 ### Settings  
 - **EncounterRNGBS > MaxTIDAdvances**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
