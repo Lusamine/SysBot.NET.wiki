@@ -19,8 +19,6 @@ It assumes that you want the first language on the screen. If this isn't true, e
 ## CopySeed Bot (EncBotCopySeedBS)  
 Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
 
-Attaching controllers clicks A, so if your game is minimized, hover over a different game to avoid resuming.
-
 - 128-bit output is directly from RAM.
 - 64-bit output is in the order s0, s1. It is directly read from RAM.
 - 64-bit PokeFinder is in the order s0-s1, s2-s3 using the CaptureSight seeds. It is used specifically by PokeFinder.
@@ -30,7 +28,7 @@ Attaching controllers clicks A, so if your game is minimized, hover over a diffe
 - **EncounterRNGBS > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
 ## RNG Monitor Bot (EncBotRNGMonitorBS)  
-Watches the global RNG state and reports it in the format specified. This will also append the total advances since the bot was started and number of advances since previous reported RNG state.
+Watches the global RNG state and reports it in the format specified. This will append the total advances since the bot was started and number of advances since previous reported RNG state. Starting the bot copies the initial RNG state to clipboard.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
 
