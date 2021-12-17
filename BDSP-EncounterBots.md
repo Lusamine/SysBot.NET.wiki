@@ -24,7 +24,14 @@ Attaching controllers clicks A, so if your game is minimized, hover over a diffe
 - 32-bit output is in the order s0, s1, s2, s3, same as CaptureSight output.
 
 ### Settings  
-- **EncounterRNGBS > CopySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
+- **EncounterRNGBS > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
+
+## RNG Monitor Bot (EncBotRNGMonitorBS)  
+Watches the global RNG state and reports it in the format specified. This will also append the total advances since the bot was started and number of advances since previous reported RNG state.
+
+### Settings  
+- **EncounterRNGBS > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
+- **EncounterRNGBS > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
 Used for research. Prints the character's current zoneID continuously.
