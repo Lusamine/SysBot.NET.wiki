@@ -56,7 +56,7 @@ Attaching controllers clicks A, so if your game is minimized, hover over a diffe
 - **Encounter > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
 ## RNG Monitor Bot (EncBotRNGMonitor)  
-Watches the global RNG state and reports it in the format specified. This will also append the total advances since the bot was started and number of advances since previous reported RNG state.
+Watches the global RNG state and reports it in the format specified. This will append the total advances since the bot was started and number of advances since previous reported RNG state. Starting the bot copies the initial RNG state to clipboard.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
 
