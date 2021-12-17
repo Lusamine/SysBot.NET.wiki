@@ -1,4 +1,4 @@
-Random encountering is silly when RNG abuse exists, so these bots will be tools to facilitate that. I don't write the guides for RNG abuse and what I'm doing is probably not The Official Method, so it's your responsibility to learn how the actual RNG manipulation works.
+Random encountering is silly when RNG abuse exists, so these bots will be tools to facilitate RNG abuse. I don't write the guides for RNG abuse and what I'm doing is probably not The Official Method, so it's your responsibility to learn how the actual RNG manipulation works.
 
 I won't ever make tools to RNG abuse a target for you, because that's the equivalent of you plugging in my toaster and boasting about the quality of your toast. These tools will only do the most boring, tedious, and unskilled tasks to help you in your RNG endeavors.
 
