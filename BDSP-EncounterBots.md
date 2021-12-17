@@ -31,6 +31,8 @@ Attaching controllers clicks A, so if your game is minimized, hover over a diffe
 ## RNG Monitor Bot (EncBotRNGMonitorBS)  
 Watches the global RNG state and reports it in the format specified. This will also append the total advances since the bot was started and number of advances since previous reported RNG state.
 
+If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
+
 ![image](https://user-images.githubusercontent.com/30205550/146483514-2c4465e5-deb8-45f6-bfdb-15ba4f33e43f.png)
 
 ### Settings  
