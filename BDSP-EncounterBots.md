@@ -35,7 +35,7 @@ Watches the global RNG state and reports it in the format specified.
 - Copies the initial RNG state to clipboard when the bot is started.
 - Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded.
 
-If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
+If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button. Be aware that this does not work in the Grand Underground because advancements continue even when paused.
 
 ![image](https://user-images.githubusercontent.com/30205550/146483514-2c4465e5-deb8-45f6-bfdb-15ba4f33e43f.png)
 
