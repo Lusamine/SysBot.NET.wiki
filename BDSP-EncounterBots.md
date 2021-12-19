@@ -17,7 +17,7 @@ It assumes that you want the first language on the screen. If this isn't true, e
 - **EncounterRNGBS > DisplaySeedMode**: Changes the final output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
 ## CopySeed Bot (EncBotCopySeedBS)  
-Tool for the lazy. Clicking Start copies the global RNG state to clipboard and outputs it in the log.
+Tool for the lazy to reset and check initial seeds. Clicking "Start" copies the global RNG state to clipboard and outputs it in the log.
 
 - 128-bit output is directly from RAM.
 - 64-bit output is in the order s0, s1. It is directly read from RAM.
