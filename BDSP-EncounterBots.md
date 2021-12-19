@@ -28,7 +28,7 @@ Tool for the lazy to reset and check initial seeds. Clicking "Start" copies the 
 - **EncounterRNGBS > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
 ## RNG Monitor Bot (EncBotRNGMonitorBS)  
-Watches the global RNG state and reports it in the format specified.
+Watches the global RNG state and reports it in the format specified. Notably, this can be connected at the same time as other bots so it's possible to scroll the Pokédex and have this bot halt the game once a target is hit.
 
 ### Features  
 - Displays total advances since the bot was started and number of advances since previous reported RNG state.
