@@ -7,7 +7,7 @@ You'll need to compile the program yourself. Since it's open source, it's also f
 
 Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
 
-A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Monitor, ZoneID) can be added to the same IP address to run on the same Switch.
+A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Monitor, ZoneID) can be added to the same IP address to run on the same Switch. Conflicts may still arise with some bot combinations; this is left to the user to manage.
 
 ![image](https://user-images.githubusercontent.com/30205550/146756040-87cd150d-7eb2-4c7f-be63-fe46959e23bb.png)
 
