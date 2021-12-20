@@ -7,6 +7,10 @@ You'll need to compile the program yourself. Since it's open source, it's also f
 
 Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
 
+A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Monitor, ZoneID) can be added to the same IP address to run on the same Switch.
+
+![image](https://user-images.githubusercontent.com/30205550/146756040-87cd150d-7eb2-4c7f-be63-fe46959e23bb.png)
+
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
 This is a fork, so support is _not_ provided on the official server, PKHeX Development Projects. Even if I maintain SysBot.NET for the public, nobody there should be expected to provide support for my personal code that is hidden on a branch on a fork. The programs here are provided as-is; if they help you, great!
