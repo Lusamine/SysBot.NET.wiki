@@ -33,7 +33,7 @@ Watches the global RNG state and reports it in the format specified. Notably, th
 ### Features  
 - Displays total advances since the bot was started and number of advances since previous reported RNG state.
 - Copies the initial RNG state to clipboard when the bot is started.
-- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded. Be aware that this does not work in the Grand Underground because advancements continue even when paused. Make sure you account for any residual keypresses or advances and set a safe threshold to stop.
+- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded. Make sure you account for any residual keypresses or advances and set a safe threshold to stop. Be aware that this does not work in the Grand Underground because advancements continue even when minimized.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
 
@@ -49,7 +49,7 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 Flips rapidly between two pages in the Pokédex to advance the RNG state.
 
 ### Usage  
-- The recommended use is to combine this with RNG Monitor bot so it can minimize the game when a certain number of advances have been reached.
+- The recommended use is to combine this with RNG Monitor bot so it can minimize the game when a certain number of advances have been reached. Increase the frequency of checking the RNG state for more precision.
 - Start in the Pokédex on the Pokémon you want to start flipping on. The more entries you have, the better. Experiment with which pages give the most advancements.
 - Note that if RNG Monitor minimizes the game, there will still be residual scroll when you resume the game. Either stop earlier for safety or click B immediately on resuming.
 
