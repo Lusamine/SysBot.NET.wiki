@@ -33,7 +33,7 @@ Watches the global RNG state and reports it in the format specified. Notably, th
 ### Features  
 - Displays total advances since the bot was started and number of advances since previous reported RNG state.
 - Copies the initial RNG state to clipboard when the bot is started.
-- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded. Be aware that this does not work in the Grand Underground because advancements continue even when paused.
+- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded. Be aware that this does not work in the Grand Underground because advancements continue even when paused. Make sure you account for any residual keypresses or advances and set a safe threshold to stop.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
 
@@ -43,6 +43,25 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 - **EncounterRNGBS > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
 - **EncounterRNGBS > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
 - **EncounterRNGBS > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
+
+
+## Dex Flip Bot (EncBotDexFlipBS)  
+Flips rapidly between two pages in the Pokédex to advance the RNG state.
+
+### Usage  
+- The recommended use is to combine this with RNG Monitor bot so it can minimize the game when a certain number of advances have been reached.
+- Start in the Pokédex on the Pokémon you want to start flipping on. The more entries you have, the better. Experiment with which pages give the most advancements.
+- Note that if RNG Monitor minimizes the game, there will still be residual scroll when you resume the game. Either stop earlier for safety or click B immediately on resuming.
+
+![image](https://user-images.githubusercontent.com/30205550/146979595-17e5964b-9332-4308-83a2-07edda63bd67.png)
+
+### Features  
+- Resets the Pokédex after about 6 minutes due to degraded performance. For whatever reason, the BDSP Pokédex gets laggier after too much scrolling.
+- Checks the RNG state periodically to ensure that it is advancing. If no change is detected, it assumes that RNG Monitor has minimized the game and exits the routine automatically.
+- Toggle between flipping National Dex or Sinnoh Dex -- good for users who don't have a full National Dex or don't want to obtain one.
+
+### Settings  
+- **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
 Used for research. Prints the character's current zoneID continuously.
