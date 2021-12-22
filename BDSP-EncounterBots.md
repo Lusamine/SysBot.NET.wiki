@@ -50,7 +50,7 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 
 ### Usage  
 - The recommended use is to combine this with RNG Monitor bot so it can minimize the game when a certain number of advances have been reached. Increase the frequency of checking the RNG state for more precision.
-- Start in the Pokédex on the Pokémon you want to start flipping on. The more entries you have, the better. Experiment with which pages give the most advancements.
+- Start in the middle of the Pokédex pages. The more entries you have visible per flip, the better.
 - Note that if RNG Monitor minimizes the game, there will still be residual scroll when you resume the game. Either stop earlier for safety or click B immediately on resuming.
 
 ![image](https://user-images.githubusercontent.com/30205550/146979595-17e5964b-9332-4308-83a2-07edda63bd67.png)
