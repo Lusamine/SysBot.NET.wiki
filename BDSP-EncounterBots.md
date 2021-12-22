@@ -61,7 +61,7 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 - Toggle between flipping National Dex or Sinnoh Dex -- good for users who don't have a full National Dex or don't want to obtain one.
 
 ### Settings  
-- **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex.
+- **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex. Leave this as true if you only have Sinnoh Dex.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
 Used for research. Prints the character's current zoneID continuously.
