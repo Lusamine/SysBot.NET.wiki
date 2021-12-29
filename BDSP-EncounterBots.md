@@ -7,7 +7,7 @@ This bot resets the game and checks the game's main RNG for a desired TID, then 
 
 Once a match is found, the bot will advance until it is within 15 advances of the target TID, then minimize the game by clicking HOME. You can then perform the remaining advances and select your character to complete the TID RNG yourself.
 
-It assumes that you want the first language on the screen. If this isn't true, edit the keypresses before compiling.
+It assumes that you want the first language on the screen. You can change the default language by changing the Switch console language. If this isn't working for your language, edit the keypresses before compiling.
 
 ![image](https://user-images.githubusercontent.com/30205550/146559007-805fe72f-18b2-4fe3-8449-07f1b6874e3e.png)
 
