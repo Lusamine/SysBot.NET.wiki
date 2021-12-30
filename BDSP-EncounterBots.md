@@ -50,6 +50,7 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 
 ### Usage  
 - The recommended use is to combine this with RNG Monitor bot so it can minimize the game when a certain number of advances have been reached. Increase the frequency of checking the RNG state for more precision.
+- View an entry in your preferred Pokédex (National vs Sinnoh) before starting the bot. This forces the Pokédex to open on the correct page immediately.
 - Start in the middle of the Pokédex pages. The more entries you have visible per flip, the better.
 - Note that if RNG Monitor minimizes the game, there will still be residual scroll when you resume the game. Either stop earlier for safety or click B immediately on resuming.
 
@@ -58,7 +59,6 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 ### Features  
 - Resets the Pokédex after about 6 minutes due to degraded performance. For whatever reason, the BDSP Pokédex gets laggier after too much scrolling.
 - Checks the RNG state periodically to ensure that it is advancing. If no change is detected, it assumes that RNG Monitor has minimized the game and exits the routine automatically.
-- Toggle between flipping National Dex or Sinnoh Dex -- good for users who don't have a full National Dex or don't want to obtain one.
 
 ### Settings  
 - **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex. Leave this as true if you only have Sinnoh Dex.
