@@ -1,4 +1,4 @@
-Everything on the official SysBot.NET wiki's [Troubleshooting page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) still applies. Go there for any issues with bad RAM reads and connection errors.
+Everything on the official SysBot.NET wiki's [Troubleshooting page](https://github.com/kwsch/SysBot.NET/wiki/Troubleshooting) still applies. Go there for any issues with bad RAM reads and connection errors. Running with cheats and overlays is still asking for RAM shift problems.
 
 Common issues specific to this fork include:
 ### I am not getting clean keypresses!  
