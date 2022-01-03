@@ -1,5 +1,5 @@
 # Moar EncounterBots  
-This is a fork for extra EncounterBots that may be useful but too niche to add to the main SysBot.NET repository.
+This is a fork for extra EncounterBots that may be useful but too niche to add to the main SysBot.NET repository. Everything on the main [Wiki](https://github.com/kwsch/SysBot.NET/wiki) still applies; this assumes you are familiar with using SysBot.NET.
 
 See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterbots).
 
