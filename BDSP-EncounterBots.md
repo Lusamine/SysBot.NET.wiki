@@ -61,7 +61,6 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 - Checks the RNG state periodically to ensure that it is advancing. If no change is detected, it assumes that RNG Monitor has minimized the game and exits the routine automatically.
 
 ### Settings  
-- **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex. Leave this as true if you only have Sinnoh Dex.
 - **DexFlipMainLoopSleepTime**: Changes sys-botbase's main loop sleep time from the default of 50.
 - **DexFlipStickSetTime**: Changes the rate of the bot using SetStick to flip the dex.
 
