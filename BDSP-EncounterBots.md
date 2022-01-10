@@ -57,7 +57,7 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 ![image](https://user-images.githubusercontent.com/30205550/146979595-17e5964b-9332-4308-83a2-07edda63bd67.png)
 
 ### Features  
-- Resets the Pokédex after about 6 minutes due to degraded performance. For whatever reason, the BDSP Pokédex gets laggier after too much scrolling.
+- Resets the Pokédex after about 3 minutes due to degraded performance. For whatever reason, the BDSP Pokédex gets laggier after too much scrolling.
 - Checks the RNG state periodically to ensure that it is advancing. If no change is detected, it assumes that RNG Monitor has minimized the game and exits the routine automatically.
 
 ### Settings  
