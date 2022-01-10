@@ -62,6 +62,10 @@ Flips rapidly between two pages in the Pokédex to advance the RNG state.
 
 ### Settings  
 - **EncounterRNGBS > DexFlipNational**: Changes whether to flip the National Dex or the Sinnoh Dex. Leave this as true if you only have Sinnoh Dex.
+- **DexFlipMainLoopSleepTime**: Changes sys-botbase's main loop sleep time from the default of 50.
+- **DexFlipStickSetTime**: Changes the rate of the bot using SetStick to flip the dex.
+
+The default values of 39 for `DexFlipMainLoopSleepTime` and 40 for `DexFlipStickSetTime` achieve an advancement rate of about 185k per minute for me. You can experiment with setting these values to try and optimize this further. Leave these values alone if you are unsure how it works.
 
 ## ZoneID Printer Bot (EncBotZoneIDBS)  
 Used for research. Prints the character's current zoneID continuously.
