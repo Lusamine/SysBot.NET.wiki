@@ -61,7 +61,7 @@ Watches the global RNG state and reports it in the format specified.
 ### Features  
 - Displays total advances since the bot was started and number of advances since previous reported RNG state.
 - Copies the initial RNG state to clipboard when the bot is started.
-- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded.
+- Optionally pauses the game by clicking X if `MaxTotalAdvances` is exceeded.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
 
