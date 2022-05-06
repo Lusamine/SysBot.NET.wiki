@@ -14,3 +14,5 @@ A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Mon
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
 This is a fork, so support is _not_ provided on the official server, PKHeX Development Projects. Even if I maintain SysBot.NET for the public, nobody there should be expected to provide support for my personal code that is hidden on a branch on a fork. The programs here were made for myself and my friends and are provided as-is; if they help you, a stranger, great!
+
+**Do not ask for help on PKHeX Development Projects; you will be warned.**
