@@ -42,6 +42,8 @@ Checks RNG states to hunt for overworld legendary birds. This bot can be configu
 - **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements.
 - **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate, level, and IVs. Enable this if you want the bot to turn on a lure for spawns.
 - **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 per hour, or twice that with a lure active.
+    - With lure advancements, suggested settings are `26` for any bird and `64` for a specific bird.
+    - Without lure advancements, suggested settings are `37` for any bird and `91` for a specific bird.
 - **PauseOnBirdMatch**: If enabled, the bot will minimize on any bird that spawns so you can catch it. If disabled, the bot will wait for it to spawn, check if it matches `StopConditions` same as Radar Bot, and continue resetting RNG states if no match.
 - **ExtraTimeEnterPMC**: Add extra time in milliseconds after entering the Pokémon Center if you get stuck inside.
 - **ExtraTimeExitPMC**: Add extra time in milliseconds after leaving the Pokémon Center if you get stuck outside.
