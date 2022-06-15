@@ -2,6 +2,8 @@ Here are a collection of programs for hunting Pokémon in Let's Go: Pikachu and 
 
 To change the program to LGPE mode, open the exe once and close it to generate a `config.json`. Edit this file in a text editor and change the `Mode` to `100`.
 
+Matching an encounter will cause the bot to minimize the game.
+
 ## General Settings  
 These settings are specific to this fork and apply to multiple bots. Settings not listed here are the same as the main repository.  
 - **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
