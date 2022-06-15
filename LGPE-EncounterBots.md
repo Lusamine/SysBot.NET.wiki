@@ -34,7 +34,7 @@ Used to check overworld spawns without encountering them. The bot will check and
 Checks RNG states to hunt for overworld legendary birds. This bot can be configured to target specific birds or any birds, and to pause on every target or simply check it for a match and continue if no match is found.
 
 ### General Setup  
-- This program is configured for the Pokémon Center outside of Mt. Moon's entrance. Stand outside right where you leave the building.
+- This program is configured for the Pokémon Center outside of Mt. Moon's entrance. Start outside in front of the door.
 - You must have access to sky spawns and to have captured all 3 static legendary birds in their respective dungeons.
 
 ### Settings  
