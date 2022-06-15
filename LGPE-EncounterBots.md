@@ -36,7 +36,7 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 
 ### General Setup  
 - This program is configured for the Pokémon Center outside of Mt. Moon's entrance. Start outside in front of the door.
-- You must have access to sky spawns and all 3 static legendary birds captured in their respective dungeons.
+- You must have access to sky spawns and have all 3 static legendary birds captured in their respective dungeons.
 
 ### Settings  
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
