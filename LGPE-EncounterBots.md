@@ -1,0 +1,47 @@
+Here are a collection of programs for hunting Pokémon in Let's Go: Pikachu and Let's Go: Eevee.
+
+To change the program to LGPE mode, open the exe once and close it to generate a `config.json`. Edit this file in a text editor and change the `Mode` to `100`.
+
+## General Settings  
+These settings are specific to this fork and apply to multiple bots.  
+- **ContinueAfterMatch**: For bots with Discord integration. Works the same as EncounterBot on the main repository.
+- **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
+- **CatchComboLength**: Set the length of the catch combo if you have a species chosen.
+- **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature.
+
+## Reset Bot (EncBotResetLGPE)  
+Used to reset static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runaways on GO Park encounters to reset speed.
+
+### General Setup  
+- Static Encounters: Stand in front of the legendary and save the game. Your lead does not matter. The bot will reset the game.
+- GO Park Encounters: Stand in front of the encounter. The bot will run away and re-encounter.
+
+### Settings  
+- **EncounterLGPE > EncounteringType**: Pick either `StaticLGPE` or `GOParkLGPE`.
+- **Operations > Timing**: These settings may need to be adjusted per the official SysBot.NET Wiki.
+
+## Radar Bot (EncBotRadarLGPE)  
+Used to check overworld spawns without encountering them. The bot will check and run away from any Pokémon that accidentally bump into your character and start an encounter.
+
+### General Setup  
+- Stand anywhere in the area of interest.
+
+### Settings  
+- **Operation > StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
+- **Operation > StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field as any Articuno, Zapdos, or Moltres matching the `ShinyTarget`.
+
+## Bird Watch Bot (EncBotBirdWatchLGPE)  
+Checks RNG states to hunt for overworld legendary birds. This bot can be configured to target specific birds or any birds, and to pause on every target or simply check it for a match and continue if no match is found.
+
+### General Setup  
+- This program is configured for the Pokémon Center outside of Mt. Moon's entrance. Stand outside right where you leave the building.
+- You must have access to sky spawns and to have captured all 3 static legendary birds in their respective dungeons.
+
+### Settings  
+- **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
+- **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements.
+- **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate, level, and IVs. Enable this if you want the bot to turn on a lure for spawns.
+- **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 per hour, or twice that with a lure active.
+- **PauseOnBirdMatch**: If enabled, the bot will minimize on any bird that spawns so you can catch it. If disabled, the bot will wait for it to spawn, check if it matches `StopConditions` same as Radar Bot, and continue resetting RNG states if no match.
+- **ExtraTimeEnterPMC**: Add extra time in milliseconds after entering the Pokémon Center if you get stuck inside.
+- **ExtraTimeExitPMC**: Add extra time in milliseconds after leaving the Pokémon Center if you get stuck outside.
