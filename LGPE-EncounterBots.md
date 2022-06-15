@@ -9,7 +9,7 @@ These settings are specific to this fork and apply to multiple bots. Settings no
 - **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature.
 
 ## Reset Bot (EncBotResetLGPE)  
-Used to reset static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runaways on GO Park encounters to reset speed.
+Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runaways on GO Park encounters to reset speed.
 
 ### General Setup  
 - Static Encounters: Stand in front of the legendary and save the game. Your lead does not matter. The bot will reset the game.
