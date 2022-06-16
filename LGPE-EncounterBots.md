@@ -47,8 +47,7 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 ### Settings  
 - **Operation > StopConditions**: Should be set up same as for Radar Bot.
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
-- **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements.
-- **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate, level, and IVs. Enable this if you want the bot to turn on a lure for spawns.
+- **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements. Note that this is separate from **SetMaxLureEncounter**, which is for spawning.
 - **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 per hour, or twice that with a lure active.
     - With lure advancements, suggested settings are `52` for any bird and `128` for a specific bird.
     - Without lure advancements, suggested settings are `37` for any bird and `91` for a specific bird.
