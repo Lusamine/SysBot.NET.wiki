@@ -21,7 +21,7 @@ Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runawa
 
 ### Settings  
 - **EncounterLGPE > EncounteringType**: Pick either `StaticLGPE` or `GOParkLGPE`.
-- **Operation > Timing**: These settings may need to be adjusted per the official SysBot.NET Wiki.
+- **Operation > Timing**: These settings may need to be adjusted per the official SysBot.NET Wiki. In particular, if you get stuck on the screen to select a controller, increase `ExtraTimeLoadGame` by 1000 ms until the issue goes away.
 - **Operation > StopConditions**: This should be configured in the same way as the base program.
 
 ## Radar Bot (EncBotRadarLGPE)  
