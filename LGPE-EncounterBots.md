@@ -24,6 +24,7 @@ Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runawa
 - **EncounterLGPE > EncounteringType**: Pick either `StaticLGPE` or `GOParkLGPE`.
 - **Operation > Timing**: These settings may need to be adjusted per the official SysBot.NET Wiki. In particular, if you get stuck on the screen to select a controller, increase `ExtraTimeLoadGame` by 1000 ms until the issue goes away.
 - **Operation > StopConditions**: This should be configured in the same way as the base program.
+- **ContinueAfterMatch**: For bots with Discord integration. Used for resets only.
 
 ## Radar Bot (EncBotRadarLGPE)  
 Used to check overworld spawns without encountering them. The bot will check and run away from any Pokémon that accidentally bump into your character and start an encounter.
