@@ -11,7 +11,7 @@ These settings are specific to this fork and apply to multiple bots. Settings no
 - **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
 - **CatchComboLength**: Set the length of the catch combo if you have a species chosen.
 - **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature. Day changes may make this ineffective. For best results, save the same day you are running the game. It may work to save in the future and revert the time to current day.
-- **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate, level, and IVs. Enable this if you want the bot to turn on a lure for spawns.
+- **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate and level (max level + 1). Enable this if you want the bot to turn on a lure for spawns.
 
 ## Reset Bot (EncBotResetLGPE)  
 Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runaways on GO Park encounters to reset speed.
