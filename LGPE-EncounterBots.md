@@ -4,6 +4,8 @@ To change the program to LGPE mode, open the exe once and close it to generate a
 
 Matching an encounter will cause the bot to minimize the game.
 
+Disable movies and set text speed to fast for best results.
+
 ## General Settings  
 These settings are specific to this fork and apply to multiple bots. Settings not listed here are the same as the main repository.  
 - **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
