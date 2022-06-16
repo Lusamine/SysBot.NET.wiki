@@ -44,6 +44,7 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 - You must have access to sky spawns and have all 3 static legendary birds captured in their respective dungeons.
 
 ### Settings  
+- **Operation > StopConditions**: Should be set up same as for Radar Bot.
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
 - **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements.
 - **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate, level, and IVs. Enable this if you want the bot to turn on a lure for spawns.
