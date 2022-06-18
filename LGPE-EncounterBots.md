@@ -39,7 +39,7 @@ Used to check overworld spawns without encountering them. The bot will check and
 ## Bird Watch Bot (EncBotBirdWatchLGPE)  
 Checks RNG states to hunt for overworld legendary bird spawns. This bot can be configured to target specific birds or any birds, and to pause on every target or simply check it for a match and continue if no match is found. It cannot predict shiny state (PID generation is cryptosecure), only whether a bird will spawn.
 
-![image](https://user-images.githubusercontent.com/30205550/173985920-f8d8eef9-e711-463a-9ebc-f415ed90d8f7.png)
+![image](https://user-images.githubusercontent.com/30205550/174443919-f26b4687-2f90-436e-a423-0321470d9313.png)
 
 ### General Setup  
 - This program is configured for the Pokémon Center outside of Mt. Moon's entrance. Start outside in front of the door.
