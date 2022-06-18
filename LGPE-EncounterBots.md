@@ -48,6 +48,7 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 ### Settings  
 - **Operation > StopConditions**: Should be set up same as for Radar Bot.
     - **StopConditions > ShinyTarget** will only be used for radar scans. If the program is set to `PauseOnBirdMatch`, it will do so regardless of whether it is shiny since it is meant to be caught to extend the combo.
+    - **Operation > StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field to any Articuno, Zapdos, or Moltres for radar scans only. Does not affect bot pausing on nonmatching birds for capture.
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
 - **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements. Note that this is separate from **SetMaxLureEncounter**, which is for spawning.
 - **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 per hour, or twice that with a lure active.
