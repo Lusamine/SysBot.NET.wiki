@@ -66,17 +66,17 @@ Here are some combinations of settings for particular use cases.
     - **StopConditions > StopOnSpecies** = None
     - **StopConditions > ShinyTarget** = does not matter, will never be checked
     - **StopConditions > StopOnAllBirdsLGPE** = True
-- Minimize game on every Moltres regardless of whether it is shiny or not, and minimize game if radar scan finds shiny Articuno or shiny Zapdos.
+- Minimize game on every Moltres regardless of whether it is shiny or not, and check every Articuno or Zapdos with radar scan. Minimize game if radar scan finds shiny Articuno or shiny Zapdos.
     - **EncounterLGPE > PauseOnBirdMatch** = True
     - **StopConditions > StopOnSpecies** = Moltres
     - **StopConditions > ShinyTarget** = AnyShiny (will only be used for radar scans).
     - **StopConditions > StopOnAllBirdsLGPE** = True
-- Minimize game on every Articuno, and ignore all Zapdos and Moltres.
+- Minimize game on every Articuno, and do not bother waiting to check any Zapdos or Moltres.
     - **EncounterLGPE > PauseOnBirdMatch** = True
     - **StopConditions > StopOnSpecies** = Articuno
     - **StopConditions > ShinyTarget** = does not matter, will never be checked
     - **StopConditions > StopOnAllBirdsLGPE** = False
-- Minimize game on every shiny bird only.
+- Minimize game on every shiny bird only. Check all birds.
     - **EncounterLGPE > PauseOnBirdMatch** = False
     - **StopConditions > StopOnSpecies** = None
     - **StopConditions > ShinyTarget** = AnyShiny
