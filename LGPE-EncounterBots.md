@@ -47,11 +47,37 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 
 ### Settings  
 - **Operation > StopConditions**: Should be set up same as for Radar Bot.
+    - **StopConditions > ShinyTarget** will only be used for radar scans. If the program is set to `PauseOnBirdMatch`, it will do so regardless of whether it is shiny since it is meant to be caught to extend the combo.
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
 - **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements. Note that this is separate from **SetMaxLureEncounter**, which is for spawning.
 - **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 per hour, or twice that with a lure active.
     - With lure advancements, suggested settings are `52` for any bird and `128` for a specific bird.
     - Without lure advancements, suggested settings are `37` for any bird and `91` for a specific bird.
-- **PauseOnBirdMatch**: If enabled, the bot will minimize on any bird that spawns so you can catch it. If disabled, the bot will wait for it to spawn, check if it matches `StopConditions` same as Radar Bot, and continue resetting RNG states if no match.
+- **PauseOnBirdMatch**: If enabled, the bot will minimize the game on a bird that spawns so you can catch it. If disabled, the bot will wait for it to spawn, check if it matches `StopConditions` same as Radar Bot, and continue resetting RNG states if no match.
+    - If **StopConditions > StopOnSpecies** is set to a bird, it will only pause on that species and radar scan the others.
+    - If **StopConditions > StopOnSpecies** is set to `None`, it will only pause all birds.
 - **ExtraTimeEnterPMC**: Add extra time in milliseconds after entering the Pokémon Center if you get stuck inside.
 - **ExtraTimeExitPMC**: Add extra time in milliseconds after leaving the Pokémon Center if you get stuck outside.
+
+### Example Settings  
+Here are some combinations of settings for particular use cases.
+- Minimize game on every bird regardless of whether it is shiny or not.
+    - **EncounterLGPE > PauseOnBirdMatch** = True
+    - **StopConditions > StopOnSpecies** = None
+    - **StopConditions > ShinyTarget** = does not matter, will never be checked
+    - **StopConditions > StopOnAllBirdsLGPE** = True
+- Minimize game on every Moltres regardless of whether it is shiny or not, and minimize game if radar scan finds shiny Articuno or shiny Zapdos.
+    - **EncounterLGPE > PauseOnBirdMatch** = True
+    - **StopConditions > StopOnSpecies** = Moltres
+    - **StopConditions > ShinyTarget** = AnyShiny (will only be used for radar scans).
+    - **StopConditions > StopOnAllBirdsLGPE** = True
+- Minimize game on every Articuno, and ignore all Zapdos and Moltres.
+    - **EncounterLGPE > PauseOnBirdMatch** = True
+    - **StopConditions > StopOnSpecies** = Articuno
+    - **StopConditions > ShinyTarget** = does not matter, will never be checked
+    - **StopConditions > StopOnAllBirdsLGPE** = False
+- Minimize game on every shiny bird only.
+    - **EncounterLGPE > PauseOnBirdMatch** = False
+    - **StopConditions > StopOnSpecies** = None
+    - **StopConditions > ShinyTarget** = AnyShiny
+    - **StopConditions > StopOnAllBirdsLGPE** = True
