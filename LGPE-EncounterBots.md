@@ -31,6 +31,7 @@ Used to check overworld spawns without encountering them. The bot will check and
 
 ### General Setup  
 - Stand anywhere in the area of interest.
+- Do not walk around with a shiny Pokémon. This can trigger the shiny detection incorrectly.
 
 ### Settings  
 - **Operation > StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
