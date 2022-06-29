@@ -23,7 +23,7 @@ Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runawa
 ### Settings  
 - **EncounterLGPE > EncounteringType**: Pick either `StaticLGPE` or `GOParkLGPE`.
 - **Operation > Timing**: These settings may need to be adjusted per the official SysBot.NET Wiki. In particular, if you get stuck on the screen to select a controller, increase `ExtraTimeLoadGame` by 1000 ms until the issue goes away.
-- **Operation > StopConditions**: This should be configured in the same way as the base program.
+- **StopConditions**: This should be configured in the same way as the base program.
 - **ContinueAfterMatch**: For bots with Discord integration. Used for resets only.
 
 ## Radar Bot (EncBotRadarLGPE)  
@@ -34,8 +34,8 @@ Used to check overworld spawns without encountering them. The bot will check and
 - Do not walk around with a shiny Pokémon. This can trigger the shiny detection incorrectly.
 
 ### Settings  
-- **Operation > StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
-- **Operation > StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field as any Articuno, Zapdos, or Moltres matching the `ShinyTarget`.
+- **StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
+- **StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field as any Articuno, Zapdos, or Moltres matching the `ShinyTarget`.
 
 ## Bird Watch Bot (EncBotBirdWatchLGPE)  
 Checks RNG states to hunt for overworld legendary bird spawns. This bot can be configured to target specific birds or any birds, and to pause on every target or simply check it for a match and continue if no match is found. It cannot predict shiny state (PID generation is cryptosecure), only whether a bird will spawn.
@@ -47,9 +47,9 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
 - You must have access to sky spawns and have all 3 static legendary birds captured in their respective dungeons.
 
 ### Settings  
-- **Operation > StopConditions**: Should be set up same as for Radar Bot.
+- **StopConditions**: Should be set up same as for Radar Bot.
     - **StopConditions > ShinyTarget** will only be used for radar scans. If the program is set to `PauseOnBirdMatch`, it will do so regardless of whether it is shiny since it is meant to be caught to extend the combo.
-    - **Operation > StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field to any Articuno, Zapdos, or Moltres for radar scans only. Does not affect bot pausing on nonmatching birds for capture.
+    - **StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field to any Articuno, Zapdos, or Moltres for radar scans only. Does not affect bot pausing on nonmatching birds for capture.
 - **DisplaySeedMode**: Configures how the RNG state is displayed when resetting.
 - **SetMaxLureAdvancements**: Having a lure active doubles the rate of RNG advancements. Enable this if you want the bot to turn on a lure during advancements. Note that this is separate from **SetMaxLureEncounter**, which is for spawning.
 - **MaxBirdWatchAdvances**: Sets the maximum number of RNG advancements to check for a bird to spawn. The normal rate at this location is about 340 RNG frames per hour, or twice that with a lure active.
