@@ -86,4 +86,4 @@ Here are some combinations of settings for particular use cases.
     - **StopConditions > StopOnAllBirdsLGPE** = True (will only be used for radar scans)
 
 ## Coordinates Bot (EncBotCoordinatesLGPE)  
-Continuously prints the character's coordinates for testing purposes. Note that this doesn't work indoors. Using Sky Dash will require you to enter a building and exit before coordinates start reading again. Not perfect in every scenario but should work in the ones that matter.
+Continuously prints the character's coordinates for testing purposes. Note that using Sky Dash will require you to enter a building and exit before coordinates start reading again. Not perfect in every scenario but should work in the ones that matter.
