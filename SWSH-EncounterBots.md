@@ -40,9 +40,7 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 ## Max Lair IV Reset Bot (EncBotLairStatReset)  
 This program resets the Max Lair until the legendary Pokémon's IVs match the IVs and Nature specified in StopConditions. It cannot check for shiny -- this isn't determined until the summary screen when the captured Pokémon are offered for the player to select.
 
-The program will reset the ore penalty for quitting the game, so no ore is required. 
-
-Taking Scientist Pokémon along the path may result in missing the legendary spread.
+The program will reset the ore penalty for quitting the game, so no ore is required.
 
 ### General Setup  
 - Ensure that the current path is winnable as a solo player. The bot only resets while offline.
