@@ -49,7 +49,7 @@ The program will reset the ore penalty for quitting the game, so no ore is requi
 ### Settings  
 - **BotEncounter > EncounterSWSH > MaxLairNoteToPick**: Can be set from 1-4. Bot will scroll through the notes to start that particular adventure.
 - **BotEncounter > EncounterSWSH > MaxLairRentalToPick**: Can be set from 1-3. Upon matching, the bot will select that rental and minimize the game.
-- **Operation > Timings > ExtraTimeLoadRaid**: Will delay joining the lobby. Add extra time in milliseconds if you are getting RNG states that start with multiple `0`'s.
+- **Operation > Timings > ExtraTimeOpenRaid**: Will wait for the lobby to fully load after clicking "Don't Invite Others". Add extra time in milliseconds if you are getting RNG states that start with multiple `0`'s.
 
 ## Fishing Bot (EncBotFish)  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
