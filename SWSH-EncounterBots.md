@@ -37,6 +37,19 @@ Based on the mechanic where [SWSH stores the species/form of the last KO'd Poké
 - If you get attacked by Nidoran, it's worth despawning them and letting something more docile spawn.
 - If Sinistea is reported as the Pokémon that is found when a streak breaks, it is phony. Note that the code checks both species and form.
 
+## Max Lair IV Reset Bot (EncBotLairStatReset)  
+This program resets the Max Lair until the legendary Pokémon's IVs match the IVs and Nature specified in StopConditions. It cannot check for shiny -- this isn't determined until the summary screen when the captured Pokémon are offered for the player to select.
+
+The program will reset the ore penalty for quitting the game, so no ore is required. 
+
+### General Setup  
+- Ensure that the current path is winnable as a solo player. The bot only resets while offline.
+- Stand in front of the Scientist to start a Dynamax Adventure.
+
+### Settings  
+- **BotEncounter > EncounterSWSH > MaxLairNoteToPick**: Can be set from 1-4, will scroll through the notes to start that particular adventure.
+- **BotEncounter > EncounterSWSH > MaxLairRentalToPick**: Can be set from 1-3. Upon matching, the bot will select that rental and minimize the game.
+
 ## Fishing Bot (EncBotFish)  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
 
