@@ -42,6 +42,8 @@ This program resets the Max Lair until the legendary Pokémon's IVs match the IV
 
 The program will reset the ore penalty for quitting the game, so no ore is required. 
 
+Taking Scientist Pokémon along the path may result in missing the legendary spread.
+
 ### General Setup  
 - Ensure that the current path is winnable as a solo player. The bot only resets while offline.
 - Stand in front of the Scientist to start a Dynamax Adventure.
