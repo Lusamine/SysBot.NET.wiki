@@ -27,6 +27,19 @@ Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runawa
 - **StopConditions**: This should be configured in the same way as the base program.
 - **ContinueAfterMatch**: For bots with Discord integration. Used for resets only.
 
+## Gift Bot (EncBotGiftLGPE)  
+Receives gifts, revives fossils, and performs in-game trades. This only checks for shiny and species.
+
+### General Setup  
+- Gift Encounters: Stand in front of the NPC and save the game. The bot will reset the game.
+- GO Park Encounters: Stand in front of the encounter. The bot will perform all trades and then reset the game.
+
+### Settings  
+These are similar to the settings for Reset Bot. Some settings particular to this bot:  
+- **EncounterLGPE > EncounteringType**: Pick either `GiftLGPE` or `TradeLGPE`.
+- **EncounterLGPE > GiftTradePokemonCount**: Set this to the number of Pokémon the bot will sample before resetting the game. For example, if you want it to do 7 trades, set it to 7.
+- **StopConditions**: This will only check species and shiny type.
+
 ## Radar Bot (EncBotRadarLGPE)  
 Used to check overworld spawns without encountering them. The bot will check and run away from any Pokémon that accidentally bump into your character and start an encounter.
 
