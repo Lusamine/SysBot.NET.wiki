@@ -33,8 +33,8 @@ Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runawa
 Receives gifts, revives fossils, and performs in-game trades. This only checks for shiny and species.
 
 ### General Setup  
-- Gift Encounters: Stand in front of the NPC and save the game. The bot will reset the game.
-- GO Park Encounters: Stand in front of the encounter. The bot will perform all trades and then reset the game.
+- Gift Encounters: Includes fossil revival. Stand in front of the NPC and save the game. The bot will reset the game.
+- Trade Encounters: Stand in front of the encounter. The bot will perform all trades and then reset the game.
 
 ### Settings  
 These are similar to the settings for Reset Bot. Some settings particular to this bot:  
