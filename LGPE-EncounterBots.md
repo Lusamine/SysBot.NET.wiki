@@ -10,7 +10,6 @@ Disable movies and set text speed to fast for best results.
 
 ## General Settings  
 These settings are specific to this fork and apply to multiple bots. Settings not listed here are the same as the main repository.  
-- **MainLoopSleepTime**: Configures the sleep time for sys-botbase for all bots. Decreasing this allows commands to be sent faster. Turn this down if you are noticing Radar bot miss encounters. Turn this up if the game is lagging from too many rapid commands. Default sys-botbase sleep time is 50 ms.
 - **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
 - **CatchComboLength**: Set the length of the catch combo if you have a species chosen.
 - **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature.
