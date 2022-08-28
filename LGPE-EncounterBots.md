@@ -4,7 +4,7 @@ To change the program to LGPE mode, open the exe once and close it to generate a
 
 Matching an encounter will cause the bot to minimize the game if it is sensitive to time.
 
-Do not ride a mount; this can interfere with radar-type detection.
+Do not ride a mount or walk around with a Pokémon; this can interfere with radar-type detection.
 
 Disable movies and set text speed to fast for best results.
 
@@ -46,7 +46,6 @@ Used to check overworld spawns without encountering them. The bot will check and
 
 ### General Setup  
 - Stand anywhere in the area of interest.
-- Do not walk around with a shiny Pokémon. This can trigger the shiny detection incorrectly.
 
 ### Settings  
 - **StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
