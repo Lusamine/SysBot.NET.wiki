@@ -2,7 +2,9 @@ Here are a collection of programs for hunting Pokémon in Let's Go: Pikachu and 
 
 To change the program to LGPE mode, open the exe once and close it to generate a `config.json`. Edit this file in a text editor and change the `Mode` to `100`.
 
-Matching an encounter will cause the bot to minimize the game.
+Matching an encounter will cause the bot to minimize the game if it is sensitive to time.
+
+Do not ride a mount; this can interfere with radar-type detection.
 
 Disable movies and set text speed to fast for best results.
 
