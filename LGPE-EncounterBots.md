@@ -37,7 +37,6 @@ Receives gifts, revives fossils, and performs in-game trades. This only checks f
 
 ### Settings  
 These are similar to the settings for Reset Bot. Some settings particular to this bot:  
-- **EncounterLGPE > EncounteringType**: Pick either `GiftLGPE` or `TradeLGPE`.
 - **EncounterLGPE > GiftTradePokemonCount**: Set this to the number of Pokémon the bot will sample before resetting the game. For example, if you want it to do 7 trades, set it to 7.
 - **StopConditions**: This will only check species and shiny type.
 
