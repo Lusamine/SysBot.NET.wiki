@@ -48,7 +48,7 @@ Used to check overworld spawns without encountering them. The bot will check and
 
 ### Settings  
 - **StopConditions**: This bot uses the `StopOnSpecies` and `ShinyTarget` fields. `ShinyTarget` will only accept `NonShiny` or `AnyShiny`.
-- **StopConditions > StopOnAllBirdsLGPE**: Overrides the `StopOnSpecies` field as any Articuno, Zapdos, or Moltres matching the `ShinyTarget`.
+- **StopConditions > StopOnAllBirdsLGPE**: In addition to the `StopOnSpecies` field, checks any Articuno, Zapdos, or Moltres matching the `ShinyTarget`.
 
 ## Bird Watch Bot (EncBotBirdWatchLGPE)  
 Checks RNG states to hunt for overworld legendary bird spawns. This bot can be configured to target specific birds or any birds, and to pause on every target or simply check it for a match and continue if no match is found. It cannot predict shiny state (PID generation is cryptosecure), only whether a bird will spawn.
