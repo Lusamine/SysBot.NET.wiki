@@ -61,8 +61,8 @@ Information about curry mechanics can be found on [this thread](https://twitter.
 - You must have exactly 2 Pokémon in your party. This is so the RNG advances at a reasonable rate. The program is calibrated for 2 Pokémon, so if you want to use more or fewer, edit it yourself.
 - Your 2 Pokémon must have enough sociability to attract wild Pokémon. See [this table](https://twitter.com/Sibuna_Switch/status/1512848586194706432) for the minimum values.
 - Your bag must have the ingredients and berries you want to use at the top. You can use the Favorite function and then sort by Favorite.
-- Stand in the area you want to hunt. Ensure that curry Pokémon exist.
 - Move the Camp button in the X menu to the first top left slot. This is to ensure that you can get back into camp if the game reboots.
+- Stand in the area you want to hunt. Save the game. Start the program while on the overworld.
 
 ### Settings  
 These settings will be explained using the [encounter tables](https://docs.google.com/spreadsheets/d/e/2PACX-1vRZ9kRvbpyqIbhm4z6s6xSzJ8os9GKeRFMHtfDm5UXUmJRWIdu0fRAzNm8TDwPSPx27jugt27ywOEec/pubhtml).  
