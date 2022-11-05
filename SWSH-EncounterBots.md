@@ -58,7 +58,7 @@ The program will start the curry when an appropriate game is found, and then wai
 Information about curry mechanics can be found on [this thread](https://twitter.com/Sibuna_Switch/status/1512848586194706432).
 
 ### General Setup  
-- You must have exactly 2 Pokémon in your party. This is so the RNG advances at a reasonable rate. The program is calibrated for 2 Pokémon, so if you want to use more or fewer, edit it yourself.
+- You must have exactly 2 Pokémon in your party. This is so the RNG state advances at a reasonable rate. The program is calibrated for 2 Pokémon, so if you want to use more or fewer, edit it yourself.
 - Your 2 Pokémon must have enough sociability to attract wild Pokémon. See [this table](https://twitter.com/Sibuna_Switch/status/1512848586194706432) for the minimum values.
 - Your bag must have the ingredients and berries you want to use at the top. You can use the Favorite function and then sort by Favorite.
 - Move the Camp button in the X menu to the first top left slot. This is to ensure that you can get back into camp if the game reboots.
