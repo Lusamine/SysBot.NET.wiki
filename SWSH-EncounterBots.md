@@ -79,6 +79,7 @@ Take Slumbering Weald as an example:
 - **BotEncounter > EncounterSWSH > CurryTimesToCook**: Number of times to make a curry before rebooting the game.
 - **BotEncounter > EncounterSWSH > CurryTargetChance**: Set this for the chance of a curry spawn based on what grade of curry you end with: 0.01 for Koffing, 0.05 for Wobbuffet, and 0.15 for Milcery. It is not possible to get a higher grade with this program since it doesn't cook the curry. For best results, aim for Milcery grade with your ingredient and berries.
 - **StopConditions > MarkOnly**: Needs to be set as `false`. Curry Pokémon are never generated with a mark; it's added later when you accept it into your party.
+- **Operation > Timings**: Needs to be configured appropriately for the program to reboot the game to restore ingredients or recover from errors.
 
 ## Fishing Bot (EncBotFish)  
 Fishes for a Pokémon at any ripple in the water. All you need to do is stand within range. Detection may be inaccurate in some locations, so please report if you encounter issues!
