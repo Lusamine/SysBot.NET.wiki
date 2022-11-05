@@ -67,7 +67,7 @@ Information about curry mechanics can be found on [this thread](https://twitter.
 - Stand in the area you want to hunt. Save the game. Start the program while on the overworld.
 
 ### Settings  
-These settings will be explained using the [encounter tables](https://docs.google.com/spreadsheets/d/e/2PACX-1vRZ9kRvbpyqIbhm4z6s6xSzJ8os9GKeRFMHtfDm5UXUmJRWIdu0fRAzNm8TDwPSPx27jugt27ywOEec/pubhtml).  
+These settings require referencing the [curry encounter tables](https://docs.google.com/spreadsheets/d/e/2PACX-1vRZ9kRvbpyqIbhm4z6s6xSzJ8os9GKeRFMHtfDm5UXUmJRWIdu0fRAzNm8TDwPSPx27jugt27ywOEec/pubhtml).  
 Take Slumbering Weald as an example:  
 ![image](https://user-images.githubusercontent.com/30205550/200128661-c4fdff97-ddb8-4717-b0f8-392441d66e88.png)  
 
