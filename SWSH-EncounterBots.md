@@ -73,10 +73,11 @@ Take Slumbering Weald as an example:
 
 - **BotEncounter > EncounterSWSH > SlotTotal**: Add up the values under Curry Weight for the area you are searching.
     - In this case, `48 + 56 + 64 + 72 + 90 + 90 = 420`.
-- **BotEncounter > EncounterSWSH > TargetSlots**: Set the encounter slot ranges you are willing to accept. Leave this blank if you want no restrictions. Encounter slots are in order and zero-indexed. You can calculate the lower bounds by adding up everything before the slot and subtracting 1. The upper bound is the sum of everything including the slot and subtracting 1.
+- **BotEncounter > EncounterSWSH > TargetSlots**: Set the encounter slot ranges you are willing to accept. Set this to cover the entire range if you want no restrictions. Encounter slots are in order and zero-indexed. You can calculate the lower bounds by adding up everything before the slot and subtracting 1. The upper bound is the sum of everything including the slot and subtracting 1.
     - For Weezing-1 only, set this field to `0-47`.
     - For Weezing-1 and Stunfisk-1, set this field to `0-47, 330-419`. 
     - For everything except Orbeetle, set this field to `0-167, 240-419`.
+    - For everything, set this field to `0-419`.
 - **BotEncounter > EncounterSWSH > CurryBerriesToUse**: Can be set from 1-10. Ensure that you have enough berries before the program reboots the game.
 - **BotEncounter > EncounterSWSH > CurryTimesToCook**: Number of times to make a curry before rebooting the game.
 - **BotEncounter > EncounterSWSH > CurryTargetChance**: Set this for the chance of a curry spawn based on what grade of curry you end with: 0.01 for Koffing, 0.05 for Wobbuffet, and 0.15 for Milcery. It is not possible to get a higher grade with this program since it doesn't cook the curry. For best results, aim for Milcery grade with your ingredient and berries.
