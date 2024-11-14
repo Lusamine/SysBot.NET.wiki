@@ -10,7 +10,7 @@ Disable movies and set text speed to fast for best results.
 
 ## General Settings  
 These settings are specific to this fork and apply to multiple bots. Settings not listed here are the same as the main repository.  
-- **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that.
+- **CatchComboSpecies**: Pick the species if you want the bot to set a catch combo for you. Set this to `None` to disable. This will not enable the extra shiny rolls on the next spawn; you still need to capture for that. The BirdWatch protocol automatically sets this to the detected bird species for each encounter.
 - **CatchComboLength**: Set the length of the catch combo if you have a species chosen.
 - **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature.
 - **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate and forces level to max level + 1. Enable this if you want the bot to turn on a lure for spawns.
