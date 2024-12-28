@@ -11,7 +11,8 @@ The date skip routine has a tendency to accidentally change your Switch console 
 ### General Setup
 - Stand close to where the desired Pokémon normally spawns. It is not currently known how close you must stand.
 - You can optionally use Encounter Power for your desired Pokémon to increase the chance that it appears. Make sure you have this active before starting the program.
-- After opening X, make sure your cursor is over a Pokémon to reduce the effects of accidental bad clicks.
+- After opening X menu, make sure your cursor is over a Pokémon to reduce the effects of accidental bad clicks.
+- Start the program with no menus open with your character on the overworld.
 
 ### Settings  
 - Use the **StopOnSpecies** and **StopOnForm** fields to select the Pokémon you want to target. Set this up before you start the bot!
