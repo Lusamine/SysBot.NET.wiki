@@ -96,7 +96,7 @@ The program will click into and out of the tree until it finds an RNG state wher
 
 ### Features  
 - Proper handling of Pokédex Recommendations. You can roll one before starting the program if you like, but note that if midnight passes, they will be cleared until the Pokédex is viewed again.
-- This program was designed for Applin from the Insular Sea with a Harvest lead. The goal was to be able to transfer this to SV to evolve to Dipplin/Hydrapple. This location has the highest rate of Applin. If you wish to use this program for another tree or another type-pulling ability, you can configure the encounter tables similarly and set "true" for any Pokémon affected by your lead ability.
+- This program was designed for Applin from the [Insular Sea](https://www.serebii.net/pokearth/galar/insularsea.shtml) with a Harvest lead. The goal was to be able to transfer this to SV to evolve to Dipplin/Hydrapple. This location has the highest rate of Applin. If you wish to use this program for another tree or another type-pulling ability, you will need to change the source code to have the proper encounter table and set "true" for any Pokémon affected by your lead ability.
 
 ### Settings
 
