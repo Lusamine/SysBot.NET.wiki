@@ -71,16 +71,16 @@ These settings require referencing the [curry encounter tables](https://docs.goo
 Take Slumbering Weald as an example:  
 ![image](https://user-images.githubusercontent.com/30205550/200128661-c4fdff97-ddb8-4717-b0f8-392441d66e88.png)  
 
-- **BotEncounter > EncounterSWSH > SlotTotal**: Add up the values under Curry Weight for the area you are searching.
+- **BotEncounter > EncounterSWSH > Curry > SlotTotal**: Add up the values under Curry Weight for the area you are searching.
     - In this case, `48 + 56 + 64 + 72 + 90 + 90 = 420`.
-- **BotEncounter > EncounterSWSH > TargetSlots**: Set the encounter slot ranges you are willing to accept. Set this to cover the entire range if you want no restrictions. Encounter slots are in order and zero-indexed. You can calculate the lower bounds by adding up everything before the slot and subtracting 1. The upper bound is the sum of everything including the slot and subtracting 1.
+- **BotEncounter > EncounterSWSH > Curry > TargetSlots**: Set the encounter slot ranges you are willing to accept. Set this to cover the entire range if you want no restrictions. Encounter slots are in order and zero-indexed. You can calculate the lower bounds by adding up everything before the slot and subtracting 1. The upper bound is the sum of everything including the slot and subtracting 1.
     - For Weezing-1 only, set this field to `0-47`.
     - For Weezing-1 and Stunfisk-1, set this field to `0-47, 330-419`. 
     - For everything except Orbeetle, set this field to `0-167, 240-419`.
     - For everything, set this field to `0-419`.
-- **BotEncounter > EncounterSWSH > CurryBerriesToUse**: Can be set from 1-10. Ensure that you have enough berries before the program reboots the game.
-- **BotEncounter > EncounterSWSH > CurryTimesToCook**: Number of times to make a curry before rebooting the game.
-- **BotEncounter > EncounterSWSH > CurryTargetChance**: Set this for the chance of a curry spawn based on what grade of curry you end with: 0.01 for Koffing, 0.05 for Wobbuffet, and 0.15 for Milcery. It is not possible to get a higher grade with this program since it doesn't cook the curry. For best results, aim for Milcery grade with your ingredient and berries.
+- **BotEncounter > EncounterSWSH > Curry > CurryBerriesToUse**: Can be set from 1-10. Ensure that you have enough berries before the program reboots the game.
+- **BotEncounter > EncounterSWSH > Curry > CurryTimesToCook**: Number of times to make a curry before rebooting the game.
+- **BotEncounter > EncounterSWSH > Curry > CurryTargetChance**: Set this for the chance of a curry spawn based on what grade of curry you end with: 0.01 for Koffing, 0.05 for Wobbuffet, and 0.15 for Milcery. It is not possible to get a higher grade with this program since it doesn't cook the curry. For best results, aim for Milcery grade with your ingredient and berries.
 - **StopConditions > MarkOnly**: Needs to be set as `false`. Curry Pokémon are never generated with a mark; it's added later when you accept it into your party.
 - **Operation > Timings**: Needs to be configured appropriately for the program to reboot the game to restore ingredients or recover from errors.
 
@@ -129,3 +129,4 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 - **Encounter > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
 - **Encounter > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
 - **Encounter > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
+- **Encounter > BellsAndWhistles**: Clicks L-stick every 100 ms to ring the bike bell or whistle, which speeds up RNG advancement. _Note that this will slightly stagger your refresh rate since sending commands requires a small extra wait._
