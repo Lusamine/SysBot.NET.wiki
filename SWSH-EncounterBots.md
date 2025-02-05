@@ -129,4 +129,6 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 - **Encounter > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
 - **Encounter > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
 - **Encounter > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
-- **Encounter > BellsAndWhistles**: Clicks L-stick every 100 ms to ring the bike bell or whistle, which speeds up RNG advancement. _Note that this will slightly stagger your refresh rate since sending commands requires a small extra wait._
+- **Encounter > AdvancementType**: Allows selecting a button to spam while monitoring RNG advancement. _Note that this will slightly stagger your refresh rate since sending commands requires a small extra wait._
+    - **BellsAndWhistles**: Presses the L-Stick. This can be used for idling in front of NPCs in overworld or attack animation spam in menu.
+    - **AButtonSpam**: Presses the A button. This can be used for mashing through the Options menu when doing advances in Rain/Thunderstorm.
