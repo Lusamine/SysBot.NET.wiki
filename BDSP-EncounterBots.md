@@ -13,6 +13,7 @@ It assumes that you want the first language on the screen. You can change the de
 
 ### Settings  
 - **EncounterRNGBS > MaxTIDAdvances**: Set how far you want the bot to search for a TID. It takes about 2.5 hours for 10000 advances.
+- **EncounterRNGBS > TIDAdvanceOnly**: Set this to "True" if you want the bot to resume advancements, but not reset to search for a target. This option is for if your advancements were interrupted for some reason, such as a PC reboot. You should be on the "Choose your photo from the lineup." screen.
 - **StopConditions > TargetTIDBS**: List of TIDs to look for separated by commas. Use the full 6-digit TID, e.g. `010101, 000666, 987354`.
 - **EncounterRNGBS > DisplaySeedMode**: Changes the final output to be one 128-bit value, two 64-bit values, or four 32-bit values.
 
