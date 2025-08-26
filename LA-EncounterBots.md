@@ -39,7 +39,9 @@ Scans the area spawner seeds for the overworld legendaries to match certain Stop
 - Handles Phione, which has 12 different spawners depending on whether Manaphy has been caught and whether 0, 1, or 2 Phione have been caught. A match for spawners that require at least 1 Phione to be caught will notify how many Phione must be caught to activate that spawner.
 
 ### Settings  
-- **EncounterLA > OWLegendary**: Select the species to target. Overworld legendaries need to start the game saved in front of the guard at the exit to Jubilife, and cave legendaries need to start the game saved outside of the target cave.
+- **EncounterLA > OWLegendary**: Select the species to target.
+  - Overworld legendaries need to start the game saved in front of the guard at the exit to Jubilife Village.
+  - Cave legendaries need to start the game saved outside of the target cave. Make sure you have not entered it after arriving in the area this time.
 - **EncounterLA > SearchDepth**: Number of advances to search for each spawner. If you change this number, the bot must be restarted for it to take effect.
 - **EncounterLA > CheckAllPhioneLayers**:
   - For each state of Manaphy (caught/uncaught), 6 distinct spawners handle Phione.
