@@ -50,3 +50,4 @@ Scans the area spawner seeds for the overworld legendaries to match certain Stop
     - If 2 Phione have been caught, 1 other spawner is active.
   - Enabling this setting allows the bot to search all 6 spawners.
   - Disabling this feature tells the bot to only search the top level spawners rather than expecting the user to catch additional Phione.
+- StopConditions: This will only check **TargetMinIVs**, **TargetMaxIVs**, **Nature**, and **HeightTarget**.
