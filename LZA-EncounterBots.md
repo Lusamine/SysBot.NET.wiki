@@ -25,6 +25,10 @@ This is a simple macro that infinitely changes time at a bench. You should be st
 The macro should work for all benches. It is up to you to find out which spawns are within range. I may add the ability to stop once 10 spawns are reached in the future.
 
 
+## A Spam Bot (EncBotASpamLZA)  
+Presses A repeatedly. This can be used for the Teleporters in Lysandre Labs.
+
+
 ## Simple Tricks Bot (EncBotSimpleTricksLZA)  
 This bot is intended to be a collection of simple macros to fly around the map and reset for shiny Pokémon. All of them expect you to be at the lowest zoom so more of the map is visible.
 
@@ -41,5 +45,9 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 ### Wild Zone 16  
 - Start location: Fly to the entrance of Wild Zone 16 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset several Falinks and a Froakie.
+
+### Sewers Rain  
+- Start location: Fly to the entrance of the Sewers and make sure holding down will point your character toward the entrance before starting the program.  
+- Action: Walks in and out of the sewers to cycle the Goomy on the docks. You should ideally start this when there is plenty of time left before day/night cycle and when it is raining.
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
