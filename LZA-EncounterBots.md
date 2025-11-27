@@ -42,4 +42,4 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 - Start location: Fly to the entrance of Wild Zone 16 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset several Falinks and a Froakie.
 
-Submissions for additional fly points are welcome if you can find me.
+Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
