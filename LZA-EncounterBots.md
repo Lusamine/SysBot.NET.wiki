@@ -30,12 +30,16 @@ This bot is intended to be a collection of simple macros to fly around the map a
 
 Each mode should be selected under `EncounterLZA > EncounteringType`.
 
+### Wild Zone 5  
+- Start location: Fly to the entrance of Wild Zone 5 before starting the program.  
+- Action: Flies to the entrance of Wild Zone 5 where it will reset Froakie, alpha Ampharos, Flaaffy, Bellsprout, Venipede, Falinks, and Electrike.
+
 ### Wild Zone 10  
 - Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 10 where it will reset Slowpoke and Carvanha. You'll also catch a couple of Pidgey on lamp posts outside the zone.  
 
 ### Wild Zone 16  
 - Start location: Fly to the entrance of Wild Zone 16 before starting the program.  
-- Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset Falinks and Froakie. This can catch Pokémon outside the zone as well.  
+- Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset several Falinks and a Froakie.
 
 Submissions for additional fly points are welcome if you can find me.
