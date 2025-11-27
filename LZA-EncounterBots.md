@@ -48,6 +48,8 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 
 ### Sewers (Rain)  
 - Start location: Fly to the entrance of the Sewers on the far left of the map and make sure holding down will point your character toward the entrance before starting the program.  
-- Action: Walks in and out of the sewers to cycle the Goomy on the docks. You should ideally start this when there is plenty of time left before day/night cycle and when it is raining.
+- Action: Walks in and out of the sewers to cycle the Goomy on the docks. You should ideally start this when there is plenty of time left before day/night cycle and when it is raining. 
+<p>
+    <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/0179ac68-2015-4009-82b8-2c73b6f38e46" />
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
