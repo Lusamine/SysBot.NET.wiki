@@ -53,3 +53,13 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
     <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/0179ac68-2015-4009-82b8-2c73b6f38e46" />
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
+
+## Pumpkaboo Bot (EncBotPumpkabooLZA)  
+This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to how these spawners work, loading them at the wrong time of day erases any stashed shinies. Therefore, this bot will perform 320 fly-ins, then fly to Hibernal Pokémon Center to use the bench to flip the time twice, then continue. It will only reset Pumpkaboo for either night or day, not both.
+
+If the player is attacked upon flying in to Café Ultimo, the bot will escape out of the gate nearby.
+
+### In-Game Setup  
+1. Use a bench to change the time to the start of night or day.
+2. Fly to Café Ultimo.
+3. Start the bot.
