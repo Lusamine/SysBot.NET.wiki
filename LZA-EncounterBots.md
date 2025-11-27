@@ -30,7 +30,7 @@ Presses A repeatedly. This can be used for the Teleporters in Lysandre Labs.
 
 
 ## Simple Tricks Bot (EncBotSimpleTricksLZA)  
-This bot is intended to be a collection of simple macros to fly around the map and reset for shiny Pokémon. All of them expect you to be at the lowest zoom so more of the map is visible.
+This bot is intended to be a collection of simple macros to fly around the map or click into doorways to reset for shiny Pokémon. All of the ones that rely on the map expect you to be fully zoomed out so less movement on the map is needed.
 
 Each mode should be selected under `EncounterLZA > EncounteringType`.
 
