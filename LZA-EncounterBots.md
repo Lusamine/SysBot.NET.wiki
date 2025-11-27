@@ -1,0 +1,35 @@
+Legends: Z-A is fairly easy to automate so these are mostly simple macros that can be done without CFW.
+
+## Reset Bot (EncBotReset)  
+This bot resets box 1 slot 1 and is intended for Eternal Flower Floette. The setup needs to be very specific to allow resetting this way.
+
+### In-Game Setup  
+To reset Eternal Flower Floette, you need to interrupt the cut scene where she is given to you.  
+1. Your 15th match in the Infinite Royale will trigger a story event. Before you enter Quasartico to trigger it, fill up every box space and party slot.
+2. Enter Quasartico. Your full box will interrupt the cut scene where you are given Floette and kick you outside Quasartico, which will then auto save.  
+  From here, you are free to do whatever you want with your boxed Pokémon as long as you do not walk inside Quasartico.
+3. When you are ready to start the bot, ensure that box 1 slot 1 is empty and your party is full.
+4. Save outside of Quasartico within an A press of the doorway.
+5. This is where you can start the program.  
+<p>
+    <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a4cd77d7-85e0-414e-9332-b4df0f8f3aae" />
+
+
+## Bench Bot (EncBotBenchLZA)  
+This is a simple macro that infinitely changes time at a bench. You should be standing in front of a bench facing downward like so when you start the program: 
+<p>
+      <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/7475f89e-4d50-480b-bfd5-30530881576c" />
+
+The macro should work for all benches. It is up to you to find out which spawns are within range. I may add the ability to stop once 10 spawns are reached in the future.
+
+
+## Simple Tricks Bot (EncBotSimpleTricksLZA)  
+This bot is intended to be a collection of simple macros to fly around the map and reset for shiny Pokémon. All of them expect you to be at the lowest zoom so more of the map is visible.
+
+Each mode should be selected under `EncounterLZA > EncounteringType`.
+
+### Wild Zone 10  
+Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
+Flies to the entrance of Wild Zone 10 where it will reset Slowpoke and Carvanha. You'll also catch a couple of Pidgey on lamp posts outside the zone.  
+
+Submissions for additional fly points are welcome if you can find me.
