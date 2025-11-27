@@ -1,7 +1,7 @@
 Legends: Z-A is fairly easy to automate so these are mostly simple macros that can also be done without CFW.
 
 ## Reset Bot (EncBotReset)  
-This bot resets box 1 slot 1 and is intended for Eternal Flower Floette. It is able to close the game before autosave occurs. The setup needs to be very specific to allow resetting this way.
+This bot resets Box 1 Slot 1 and is intended for Eternal Flower Floette. It is able to close the game before autosave occurs. The setup needs to be very specific to allow resetting this way.
 
 If something happens that causes the autosave to occur, such as losing connection, simply load the backup save with `DUP + X + B`.
 
@@ -10,7 +10,7 @@ To reset Eternal Flower Floette, you need to interrupt the cut scene where she i
 1. Your 15th match in the Infinite Royale will trigger a story event. Before you enter Quasartico to trigger it, fill up every box space and party slot.
 2. Enter Quasartico. Your full box will interrupt the cut scene where you are given Floette and kick you outside Quasartico, which will then auto save.  
   From here, you are free to do whatever you want with your boxed Pokémon as long as you do not walk inside Quasartico.
-3. When you are ready to start the bot, ensure that box 1 slot 1 is empty and your party is full.
+3. When you are ready to start the bot, ensure that Box 1 Slot 1 is empty, your party is full, and your current box is Box 1.
 4. Save outside of Quasartico within an A press of the doorway.
 5. This is where you can start the program.  
 <p>
