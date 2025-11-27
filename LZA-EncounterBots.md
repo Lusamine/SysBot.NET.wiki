@@ -1,7 +1,9 @@
-Legends: Z-A is fairly easy to automate so these are mostly simple macros that can be done without CFW.
+Legends: Z-A is fairly easy to automate so these are mostly simple macros that can also be done without CFW.
 
 ## Reset Bot (EncBotReset)  
-This bot resets box 1 slot 1 and is intended for Eternal Flower Floette. The setup needs to be very specific to allow resetting this way.
+This bot resets box 1 slot 1 and is intended for Eternal Flower Floette. It is able to close the game before autosave occurs. The setup needs to be very specific to allow resetting this way.
+
+If something happens that causes the autosave to occur, such as losing connection, simply load the backup save with `DUP + X + B`.
 
 ### In-Game Setup  
 To reset Eternal Flower Floette, you need to interrupt the cut scene where she is given to you.  
