@@ -34,6 +34,8 @@ This bot is intended to be a collection of simple macros to fly around the map o
 
 Each mode should be selected under `EncounterLZA > EncounteringType`.
 
+Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
+
 ### Wild Zone 5  
 - Start location: Fly to the entrance of Wild Zone 5 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 5 where it will reset Froakie, alpha Ampharos, Flaaffy, Bellsprout, Venipede, Falinks, and Electrike.
@@ -52,7 +54,7 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 <p>
     <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/0179ac68-2015-4009-82b8-2c73b6f38e46" />
 
-Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
+
 
 ## Pumpkaboo Bot (EncBotPumpkabooLZA)  
 This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to how these spawners work, loading them at the wrong time of day erases any stashed shinies. Therefore, this bot will perform 320 fly-ins, then fly to Hibernal Pokémon Center to use the bench to flip the time twice, then continue. It will only reset Pumpkaboo for either night or day, not both.
