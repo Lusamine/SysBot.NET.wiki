@@ -46,8 +46,8 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 - Start location: Fly to the entrance of Wild Zone 16 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset several Falinks and a Froakie.
 
-### Sewers Rain  
-- Start location: Fly to the entrance of the Sewers and make sure holding down will point your character toward the entrance before starting the program.  
+### Sewers (Rain)  
+- Start location: Fly to the entrance of the Sewers on the far left of the map and make sure holding down will point your character toward the entrance before starting the program.  
 - Action: Walks in and out of the sewers to cycle the Goomy on the docks. You should ideally start this when there is plenty of time left before day/night cycle and when it is raining.
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
