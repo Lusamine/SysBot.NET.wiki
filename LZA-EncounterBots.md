@@ -61,6 +61,8 @@ This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to 
 
 If the player is attacked upon flying in to Café Ultimo, the bot will escape out of the gate nearby.
 
+Rainy weather sometimes makes my game run slower, so you can change the timings if it doesn't work right for you in rain.
+
 ### In-Game Setup  
 1. Use a bench to change the time to the start of night or day, whichever you want to hunt.
 2. Fly to Café Ultimo.
