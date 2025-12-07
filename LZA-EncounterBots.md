@@ -62,6 +62,9 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 <p>
     <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/0179ac68-2015-4009-82b8-2c73b6f38e46" />
 
+### Battle Zone by Wild Zone 17 (Night)  
+- Start location: Use a bench to change the time to night until the Battle Zone to the top right of Wild Zone 17 appears. Fly there once.
+- Action: Flies to the Battle Zone which is right outside of the Skarmory and Pyroar spawns.
 
 
 ## Pumpkaboo Bot (EncBotPumpkabooLZA)  
