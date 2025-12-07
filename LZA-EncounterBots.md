@@ -36,6 +36,10 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
 
+### Wild Zone 2  
+- Start location: Fly to the entrance of Wild Zone 2 before starting the program.  
+- Action: Flies to the entrance of Wild Zone 2 where it will reset Magikarp (day), Staryu (night), Binacle, and Budew.
+
 ### Wild Zone 5  
 - Start location: Fly to the entrance of Wild Zone 5 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 5 where it will reset Froakie, alpha Ampharos, Flaaffy, Bellsprout, Venipede, Falinks, and Electrike.
