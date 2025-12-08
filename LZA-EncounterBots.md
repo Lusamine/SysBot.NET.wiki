@@ -46,7 +46,7 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 
 ### Wild Zone 8  
 - Start location: Fly to the entrance of Wild Zone 8 before starting the program.  
-- Action: Flies to the entrance of Wild Zone 8 and then tumbles into the gate where it will reset Numel, Sandile, Gible, Drilbur, Machop, and Camerupt.
+- Action: Flies to the entrance of Wild Zone 8 and then tumbles into the gate where it will reset Numel, Sandile, Gible, Drilbur, Machop, and Camerupt. This will also get alpha Garbodor in an alley behind a nearby building.
 
 ### Wild Zone 10  
 - Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
@@ -69,6 +69,8 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 ### Battle Zone by Wild Zone 17 (Night)  
 - Start location: Use a bench to change the time to night until the Battle Zone to the top right of Wild Zone 17 appears. Fly there once.
 - Action: Flies to the Battle Zone which is right outside of the Skarmory and Pyroar spawns.
+<p>
+    <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/d1608379-6c44-4902-b6fd-02a40aa3fea4" />
 
 
 ## Pumpkaboo Bot (EncBotPumpkabooLZA)  
