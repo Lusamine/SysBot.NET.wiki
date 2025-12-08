@@ -17,4 +17,4 @@ This is a fork, so support is _not_ provided on the official server, PKHeX Devel
 
 **Do not ask for help on PKHeX Development Projects; you will be warned.**
 
-I do not provide support for this program. If anything does not work for you, you have the source code so you can edit it yourself for your use case.
+I do not provide support for this program in private either. Do not contact me to ask for help. If anything does not work for you, you have the source code so you can edit it yourself for your use case.
