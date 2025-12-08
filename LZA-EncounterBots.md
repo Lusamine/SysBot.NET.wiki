@@ -44,6 +44,10 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 - Start location: Fly to the entrance of Wild Zone 5 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 5 where it will reset Froakie, alpha Ampharos, Flaaffy, Bellsprout, Venipede, Falinks, and Electrike.
 
+### Wild Zone 8  
+- Start location: Fly to the entrance of Wild Zone 8 before starting the program.  
+- Action: Flies to the entrance of Wild Zone 8 and then tumbles into the gate where it will reset Numel, Sandile, Gible, Drilbur, and Camerupt.
+
 ### Wild Zone 10  
 - Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 10 where it will reset Slowpoke and Carvanha. You'll also catch a couple of Pidgey on lamp posts outside the zone.  
