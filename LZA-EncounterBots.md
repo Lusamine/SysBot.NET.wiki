@@ -52,6 +52,10 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 - Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 10 where it will reset Slowpoke and Carvanha. You'll also catch a couple of Pidgey on lamp posts outside the zone.  
 
+### Wild Zone 14  
+- Start location: Fly to the entrance of Wild Zone 14 before starting the program.  
+- Action: Flies to the entrance of Wild Zone 14 where it will reset Drilbur, Onix, Aron, Lairon, and Emolga. You'll also catch some Pidgey and Magikarp outside the zone.  
+
 ### Wild Zone 16  
 - Start location: Fly to the entrance of Wild Zone 16 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 16 and then tumbles into the gate where it will reset several Falinks and a Froakie.
