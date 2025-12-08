@@ -46,7 +46,7 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 
 ### Wild Zone 8  
 - Start location: Fly to the entrance of Wild Zone 8 before starting the program.  
-- Action: Flies to the entrance of Wild Zone 8 and then tumbles into the gate where it will reset Numel, Sandile, Gible, Drilbur, and Camerupt.
+- Action: Flies to the entrance of Wild Zone 8 and then tumbles into the gate where it will reset Numel, Sandile, Gible, Drilbur, Machop, and Camerupt.
 
 ### Wild Zone 10  
 - Start location: Fly to the entrance of Wild Zone 10 before starting the program.  
