@@ -40,6 +40,10 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 - Start location: Fly to the entrance of Wild Zone 2 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 2 where it will reset Magikarp (day), Staryu (night), Binacle, and Budew.
 
+### Wild Zone 3  
+- Start location: Fly to the entrance of Wild Zone 3 before starting the program.  
+- Action: Flies to the entrance of Wild Zone 3 where it will reset Pikachu, Skiddo, and Flabébé. This is because the tower reset doesn't get Pikachu normally.
+
 ### Wild Zone 5  
 - Start location: Fly to the entrance of Wild Zone 5 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 5 where it will reset Froakie, alpha Ampharos, Flaaffy, Bellsprout, Venipede, Falinks, and Electrike.
