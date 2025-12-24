@@ -36,6 +36,10 @@ Each mode should be selected under `EncounterLZA > EncounteringType`.
 
 Submissions for additional fly points are welcome if they are consistent, avoid triggering aggression, and do not hack player location around the map.
 
+### Hyperspace Fast Travel  
+- Start location: Any hyperspace zone with spawns near the entrance. Make sure you have plenty of time and no aggressive Pokémon nearby.
+- Action: Opens the map and mashes A to fast travel to the entrance, reloading nearby spawns.
+
 ### Wild Zone 2  
 - Start location: Fly to the entrance of Wild Zone 2 before starting the program.  
 - Action: Flies to the entrance of Wild Zone 2 where it will reset Magikarp (day), Staryu (night), Binacle, and Budew.
