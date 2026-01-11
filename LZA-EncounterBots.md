@@ -86,7 +86,7 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
 
 
 ## Pumpkaboo Bot (EncBotPumpkabooLZA)  
-This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to how these spawners work, loading them at the wrong time of day erases any stashed shinies. Therefore, this bot will perform 320 fly-ins, then fly to Hibernal Pokémon Center to use the bench to flip the time twice, then continue. (Night is shorter than day, and the 320 is calibrated for night.) It will only reset Pumpkaboo for either night or day, not both.
+This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to how these spawners work, loading them at the wrong time of day erases any stashed shinies. Therefore, this bot will perform 320 fly-ins, then fly to Hibernal Pokémon Center to use the bench to flip the time twice, then continue. (Night is shorter than day, and the 300 is calibrated for night.) It will only reset Pumpkaboo for either night or day, not both.
 
 If the player is attacked upon flying in to Café Ultimo, the bot will escape out of the gate nearby.
 
