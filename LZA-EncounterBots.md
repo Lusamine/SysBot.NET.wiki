@@ -20,7 +20,8 @@ To reset Eternal Flower Floette, you need to interrupt the cut scene where she i
 To shorten resets for Magearna, you should interrupt the cut scene where it is given to you.  
 1. When you turn in 999 Mega Shards to Jett, she will awaken Magearna, then try to give it to you. Fill up every box slot and party slot before you talk to her.
 2. Turn in the 999 Mega Shards. Your full box will interrupt the cut scene where you are given Magearna. You should be able to save in front of Jett now.
-3. This is where you can start the program.  
+3. When you are ready to start the bot, ensure that Box 1 Slot 1 is empty, your party is full, and your current box is Box 1.
+4. This is where you can start the program.  
 <p>
     <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/98d4e886-9667-4a72-9d4c-ac1d25fc3a24" />
 
