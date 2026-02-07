@@ -1,11 +1,11 @@
 Legends: Z-A is fairly easy to automate so these are mostly simple macros that can also be done without CFW.
 
 ## Reset Bot (EncBotReset)  
-This bot resets Box 1 Slot 1 and is intended for Eternal Flower Floette. It is able to close the game before autosave occurs. The setup needs to be very specific to allow resetting this way.
+This bot resets Box 1 Slot 1. It works for Eternal Flower Floette and Magearna. It is able to close the game before autosave occurs. The setup needs to be very specific to allow resetting this way.
 
 If something happens that causes the autosave to occur, such as losing connection, simply load the backup save with `DUP + X + B`.
 
-### In-Game Setup  
+### In-Game Setup for Eternal Flower Floette  
 To reset Eternal Flower Floette, you need to interrupt the cut scene where she is given to you.  
 1. Your 15th match in the Infinite Royale will trigger a story event. Before you enter Quasartico to trigger it, fill up every box space and party slot.
 2. Enter Quasartico. Your full box will interrupt the cut scene where you are given Floette and kick you outside Quasartico, which will then auto save.  
@@ -16,6 +16,13 @@ To reset Eternal Flower Floette, you need to interrupt the cut scene where she i
 <p>
     <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/a4cd77d7-85e0-414e-9332-b4df0f8f3aae" />
 
+### In-Game Setup for Magearna  
+To shorten resets for Magearna, you should interrupt the cut scene where it is given to you.  
+1. When you turn in 999 Mega Shards to Jett, she will awaken Magearna, then try to give it to you. Fill up every box slot and party slot before you talk to her.
+2. Turn in the 999 Mega Shards. Your full box will interrupt the cut scene where you are given Magearna. You should be able to save in front of Jett now.
+3. This is where you can start the program.  
+<p>
+    <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/98d4e886-9667-4a72-9d4c-ac1d25fc3a24" />
 
 ## Bench Bot (EncBotBenchLZA)  
 This is a simple macro that infinitely changes time at a bench. You should be standing in front of a bench facing downward like so when you start the program: 
