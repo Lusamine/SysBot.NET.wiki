@@ -93,6 +93,14 @@ Submissions for additional fly points are welcome if they are consistent, avoid 
     <img width="640" height="360" alt="image" alt="image" src="https://github.com/user-attachments/assets/d1608379-6c44-4902-b6fd-02a40aa3fea4" />
 
 
+## Virizion Bot (EncBotVirizionLZA)  
+This bot walks in a loop up and down in [this designated corner](https://x.com/Sibuna_Switch/status/2001154336936566959) for a specified number of times. Once this is complete, it will press `X` to pause the game. It is up to the user to check Virizion each pass.
+
+Make sure that the camera is adjusted so the character runs parallel to the railing to the right.
+
+### Settings  
+- **EncounterLZA > LegendLoops**: Default is 40, which is a comfortable number with a 5-Star donut if the player immediately runs to this location. Adjust this based on your donut and how much time you need to run over and check Virizion.
+
 ## Pumpkaboo Bot (EncBotPumpkabooLZA)  
 This bot resets the Pumpkaboo in Wild Zone 15 by flying to Café Ultimo. Due to how these spawners work, loading them at the wrong time of day erases any stashed shinies. Therefore, this bot will perform 300 fly-ins, then fly to Hibernal Pokémon Center to use the bench to flip the time twice, then continue. (Night is shorter than day, and the 300 is calibrated for night.) It will only reset Pumpkaboo for either night or day, not both.
 
