@@ -25,6 +25,7 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 
 ### Settings  
 - **EncounterLA > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
+- **EncounterLA > ResetRNGMonitorAdvances**: Resets the counter for advances to 0 when the bot is restarted.
 - **EncounterLA > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
 - **EncounterLA > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
 
