@@ -98,5 +98,22 @@ Here are some combinations of settings for particular use cases.
     - **StopConditions > ShinyTarget** = AnyShiny (will only be used for radar scans)
     - **StopConditions > StopOnAllBirdsLGPE** = True (will only be used for radar scans)
 
+
+## RNG Monitor Bot (EncBotRNGMonitorLA)  
+Watches the RNG state used for floor item RNG and reports it in the format specified.
+
+### Features  
+- Displays total advances since the bot was started and number of advances since previous reported RNG state.
+- Copies the initial RNG state to clipboard when the bot is started.
+- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded.
+
+If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
+
+### Settings  
+- **EncounterLGPE > DisplaySeedMode**: Changes the output to be one 128-bit value, two 64-bit values, or four 32-bit values. Does not use the PokeFinder format.
+- **EncounterLGPE > ResetRNGMonitorAdvances**: Resets the counter for advances to 0 when the bot is restarted.
+- **EncounterLGPE > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
+- **EncounterLGPE > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
+
 ## Coordinates Bot (EncBotCoordinatesLGPE)  
 Continuously prints the character's coordinates for testing purposes. If you have issues with coordinates not updating, enter a building and exit. Not perfect in every scenario but should work in the ones that matter.
