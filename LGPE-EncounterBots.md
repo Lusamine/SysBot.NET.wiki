@@ -15,7 +15,7 @@ These settings are specific to this fork and apply to multiple bots. Settings no
 - **FortuneTellerNature**: Sets Madam Celadon's predicted nature. Encounters will be forced to have that nature.
 - **SetMaxLureEncounter**: Having a lure active when the encounter spawns increases the shiny rate and forces level to max level + 1. Enable this if you want the bot to turn on a lure for spawns.
 
-## Reset Bot (EncBotResetLGPE)  
+## Reset Bot (EncBotReset)  
 Resets static legendaries (Articuno, Zapdos, Moltres, Mewtwo) or performs runaways on GO Park encounters to reset speed.
 
 ### General Setup  
