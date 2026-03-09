@@ -1,0 +1,63 @@
+Here are some bots that will perform different types of hunts in FRLG on Switch. I understand it's possible to manipulate RNG in FRLG, but I won't ever make tools to RNG abuse a target for you. That's the equivalent of you plugging in my toaster and boasting about the quality of your toast. The RNG Monitor is provided as a research tool, and if someone wants to use it to write a CFW RNG manipulation guide, all the power to them.
+
+## Reset Bot (EncBotReset)  
+This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open slot in your party.
+
+### General Setup  
+- Starter: Save in front of the starter you want to select. (This has not been tested to know whether it is generated before the nickname, so use with caution.)
+- Gift: Save in front of the NPC that gives you a gift Pokémon, such as Lapras. Use the Game Corner bot for Game Corner prizes.
+- Static Encounter: Save in front of the Pokémon's icon on the overworld. Static encounters are Pokémon that are always in the same place, such as Moltres, Mewtwo, or Deoxys. 
+
+### Settings  
+- **EncounterFRLG > EncounteringType**: Select **StarterFRLG**, **GiftFRLG**, or **StaticFRLG**.
+- **EncounterFRLG > RandomTimeBeforeEncounter**: Because of FRLG's seeding, starting each encounter exactly the same way will result in the same Pokémon. This setting adds extra delay before starting the encounter to add variability to the pool of potential Pokémon.
+- **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
+
+## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
+This program buys up to 5 Pokémon from the Game Corner prize shop and checks them versus the criteria in **StopConditions**. It will be up to you to ensure that you have enough coins to purchase the number of Pokémon requested.
+
+### Settings  
+- **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
+- **EncounterFRLG > GameCornerNumberToPurchase**: Set this to the number of Pokémon you want the bot to buy. Do not set this higher than the number of Pokémon you can afford or carry.
+- **EncounterFRLG > RandomTimeBeforeEncounter**: Because of FRLG's seeding, starting each encounter exactly the same way will result in the same Pokémon. This setting adds extra delay before opening the prize shop add variability to the pool of potential Pokémon.
+- **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
+
+## Wild Encounter Bot (EncBotWildFRLG)  
+This program wiggles in place to trigger wild encounters. You should start the bot with your character facing down. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving. This allows it to be useful in the Safari Zone and with repel tricks active.
+
+This bot does not currently detect when it is possible to flee, so do not lead Pokémon that will add extra time such as shiny Pokémon or Pokémon with abilities that announce.
+
+### Settings  
+- **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
+
+## Pickup Farming Bot (EncBotPickupFRLG)  
+This program farms items with Pickup for people who do not want to inject items.
+
+Each Pokémon it encounters will be checked versus **StopConditions**. If you do not want it to stop for anything, set the criteria to something impossible, such as a species that is not in FRLG.
+
+When the PP for the lead Pokémon's attacking move is running low, the bot will heal the team using the array.
+
+If at least 2 Pickup Pokémon are holding items after a battle, the bot will open the Pokémon menu to collect them.
+
+### General Setup  
+- The ideal team setup is 6 Pickup Pokémon such as Meowth. You should carry at least 2 Pickup Pokémon.
+-  Your lead Pokémon should be high enough level that it does not learn additional moves. It should carry a move that can OHKO Gastly, Haunter, and Cubone in Lavender City's Pokémon Tower.
+- Position your character one tile to the left of the healing array. Face downward. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving.
+- You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.
+
+### Settings  
+- **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
+
+## RNG Monitor Bot (EncBotRNGMonitorFRLG)  
+Watches for the initial seed to be set if the game has not started yet, and then monitors the RNG state. You can read [this guide to learn about how the initial seed](https://retailrng.com/frlg/beginner/introduction/) is set.
+
+### Features  
+- Displays total advances from the initial seed and number of advances since previous reported RNG state.
+- Copies the initial RNG seed to clipboard when the bot is started.
+- Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded.
+
+If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
+
+### Settings  
+- **EncounterFRLG > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
+- **EncounterFRLG > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
