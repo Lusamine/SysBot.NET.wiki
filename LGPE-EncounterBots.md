@@ -99,7 +99,7 @@ Here are some combinations of settings for particular use cases.
     - **StopConditions > StopOnAllBirdsLGPE** = True (will only be used for radar scans)
 
 
-## RNG Monitor Bot (EncBotRNGMonitorLA)  
+## RNG Monitor Bot (EncBotRNGMonitorLGPE)  
 Watches the RNG state used for floor item RNG and reports it in the format specified.
 
 ### Features  
