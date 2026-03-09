@@ -2,7 +2,7 @@ Here are some bots that will perform different types of hunts in FRLG on Switch.
 
 To change the program to FRLG mode, open the exe once and close it to generate a `config.json`. Edit this file in a text editor and change the `Mode` to `101`.
 
-FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are docked when you start the bot, you will no longer be able to use them to control the game until you stop the bot. If you wish to maintain control, such as when using RNG Monitor, you should undock the joycons and let them connect wirelessly before starting the bot.
+FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are docked when you start the bot, you will no longer be able to use them to control the game until you stop the bot. If you wish to maintain control, such as when using RNG Monitor, you should undock the joycons and let them connect wirelessly before starting the bot. Sometimes, the game will crash when it is closed; this is harmless since you should have saved already.
 
 ## Reset Bot (EncBotReset)  
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
