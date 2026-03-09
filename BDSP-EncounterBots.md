@@ -1,6 +1,6 @@
-Random encountering is silly when RNG abuse exists, so these bots will be tools to facilitate RNG abuse. I don't write the guides for RNG abuse and what I'm doing is probably not The Official Method, so it's your responsibility to learn how the actual RNG manipulation works.
+Random encountering is silly when RNG manipulation exists, so these bots will be tools to facilitate RNG manipulation. I don't write the guides for RNG abuse and what I'm doing is probably not The Official Method, so it's your responsibility to learn how the actual RNG manipulation works.
 
-I won't ever make tools to RNG abuse a target for you, because that's the equivalent of you plugging in my toaster and boasting about the quality of your toast. These tools will only do the most boring, tedious, and unskilled tasks to help you in your RNG endeavors.
+I won't ever make tools to RNG manipulate a target for you, because that's the equivalent of you plugging in my toaster and boasting about the quality of your toast. These tools will only do the most boring, tedious, and unskilled tasks to help you in your RNG endeavors.
 
 ## TID RNG Bot (EncBotTIDBS)  
 This bot resets the game and checks the game's main RNG for a desired TID, then advances for it. You should have no save data and start it on the language selection screen when you first launch the game.
