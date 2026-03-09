@@ -1,7 +1,7 @@
 Here are some bots that will perform different types of hunts in FRLG on Switch. I understand it's possible to manipulate RNG in FRLG, but I won't ever make tools to RNG abuse a target for you. That's the equivalent of you plugging in my toaster and boasting about the quality of your toast. The RNG Monitor is provided as a research tool, and if someone wants to use it to write a CFW RNG manipulation guide, all the power to them.
 
 ## Reset Bot (EncBotReset)  
-This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open slot in your party.
+This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
 
 ### General Setup  
 - Starter: Save in front of the starter you want to select. (This has not been tested to know whether it is generated before the nickname, so use with caution.)
