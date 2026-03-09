@@ -14,7 +14,9 @@ This program encounters a single Pokémon and then soft resets the game. Starter
 
 ### Settings  
 - **EncounterFRLG > EncounteringType**: Select **StarterFRLG**, **GiftFRLG**, or **StaticFRLG**.
-- **EncounterFRLG > RandomTimeBeforeEncounter**: Because of FRLG's seeding, starting each encounter exactly the same way will result in the same Pokémon. This setting adds extra delay before starting the encounter to add variability to the pool of potential Pokémon.
+- **EncounterFRLG > RandomTimeSoftReset**: This setting adds extra delay before starting the game to add variability to the pool of potential Pokémon.
+- **EncounterFRLG > RandomTimeBeforeEncounter**: This setting adds extra delay before starting the encounter to add variability to the pool of potential Pokémon.
+- **EncounterFRLG > LogInitialSeed**: Turn this on to see the initial seed. This can be used to track variability.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
@@ -23,7 +25,9 @@ This program buys up to 5 Pokémon from the Game Corner prize shop and checks th
 ### Settings  
 - **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
 - **EncounterFRLG > GameCornerNumberToPurchase**: Set this to the number of Pokémon you want the bot to buy. Do not set this higher than the number of Pokémon you can afford or carry.
-- **EncounterFRLG > RandomTimeBeforeEncounter**: Because of FRLG's seeding, starting each encounter exactly the same way will result in the same Pokémon. This setting adds extra delay before opening the prize shop add variability to the pool of potential Pokémon.
+- **EncounterFRLG > RandomTimeSoftReset**: This setting adds extra delay before starting the game to add variability to the pool of potential Pokémon.
+- **EncounterFRLG > RandomTimeBeforeEncounter**: This setting adds extra delay before starting the encounter to add variability to the pool of potential Pokémon.
+- **EncounterFRLG > LogInitialSeed**: Turn this on to see the initial seed. This can be used to track variability.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Wild Encounter Bot (EncBotWildFRLG)  
