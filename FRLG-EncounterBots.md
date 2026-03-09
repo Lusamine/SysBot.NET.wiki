@@ -41,9 +41,11 @@ If at least 2 Pickup Pokémon are holding items after a battle, the bot will ope
 
 ### General Setup  
 - The ideal team setup is 6 Pickup Pokémon such as Meowth. You should carry at least 2 Pickup Pokémon.
--  Your lead Pokémon should be high enough level that it does not learn additional moves. It should carry a move that can OHKO Gastly, Haunter, and Cubone in Lavender City's Pokémon Tower.
+-  Your lead Pokémon should be high enough level that it does not learn additional moves. Its first move should OHKO Gastly, Haunter, and Cubone in Lavender City's Pokémon Tower.
 - Position your character one tile to the left of the healing array. Face downward. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving.
-- You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.
+- You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.  
+    <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/c74a8c72-d2ee-42de-bf59-02634888a86a" />
+
 
 ### Settings  
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
@@ -57,6 +59,8 @@ Watches for the initial seed to be set if the game has not started yet, and then
 - Optionally pauses the game by clicking HOME if `MaxTotalAdvances` is exceeded.
 
 If you want to pause the game's RNG advancements to look at the log, minimize it with the HOME button.
+
+<img width="672" height="374" alt="image" src="https://github.com/user-attachments/assets/1db58b8d-6d76-46ac-9c4f-29a4aff1618c" />
 
 ### Settings  
 - **EncounterFRLG > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
