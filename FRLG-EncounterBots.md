@@ -2,6 +2,8 @@ Here are some bots that will perform different types of hunts in FRLG on Switch.
 
 To change the program to FRLG mode, open the exe once and close it to generate a `config.json`. Edit this file in a text editor and change the `Mode` to `101`.
 
+FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are docked when you start the bot, you will no longer be able to use them to control the game until you stop the bot. If you wish to maintain control, such as when using RNG Monitor, you should undock the joycons and let them connect wirelessly before starting the bot.
+
 ## Reset Bot (EncBotReset)  
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
 
@@ -47,7 +49,6 @@ If at least 2 Pickup Pokémon are holding items after a battle, the bot will ope
 - Position your character one tile to the left of the healing array. Face downward. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving.
 - You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.  
     <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/c74a8c72-d2ee-42de-bf59-02634888a86a" />
-
 
 ### Settings  
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
