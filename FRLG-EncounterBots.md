@@ -49,7 +49,7 @@ If at least 2 Pickup Pokémon are holding items after a battle, the bot will ope
 
 ### General Setup  
 - The ideal team setup is 6 Pickup Pokémon such as Meowth. You should carry at least 2 Pickup Pokémon.
--  Your lead Pokémon should be high enough level that it does not learn additional moves. Its first move should OHKO Gastly, Haunter, and Cubone in Lavender City's Pokémon Tower.
+-  Your lead Pokémon should be high enough level that it does not learn additional moves. Its first move should OHKO Gastly, Haunter, and Cubone in Lavender Town's Pokémon Tower.
 - Position your character one tile to the left of the healing array. Face downward. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving.
 - You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.  
     <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/c74a8c72-d2ee-42de-bf59-02634888a86a" />
