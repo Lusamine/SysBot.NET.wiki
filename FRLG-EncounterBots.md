@@ -45,7 +45,7 @@ Each Pokémon it encounters will be checked versus **StopConditions**. If you do
 
 When the PP for the lead Pokémon's attacking move is running low, the bot will heal the team using the array.
 
-If at least 2 Pickup Pokémon are holding items after a battle, the bot will open the Pokémon menu to collect them.
+If at least 1 Pickup Pokémon is holding an item after a battle, the bot will open the Pokémon menu to collect all items. This is most effective for a team of 6 Meowth.
 
 ### General Setup  
 - The ideal team setup is 6 Pickup Pokémon such as Meowth. You should carry at least 2 Pickup Pokémon.
