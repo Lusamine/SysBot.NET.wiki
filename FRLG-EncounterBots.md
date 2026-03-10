@@ -53,6 +53,8 @@ If at least 2 Pickup Pokémon are holding items after a battle, the bot will ope
 - Position your character one tile to the left of the healing array. Face downward. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving.
 - You should open the Start Menu and position the arrow next to "Pokémon" before starting the bot.  
     <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/c74a8c72-d2ee-42de-bf59-02634888a86a" />
+- Turn off battle animations in the game settings.
+- If your lead Pokémon can learn additional moves on level-up, this routine will overwrite the first move. You can use the Move Deleter in Fuchsia City to give them more space to learn moves at the end.
 
 ### Settings  
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
