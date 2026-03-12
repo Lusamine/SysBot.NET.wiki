@@ -8,7 +8,7 @@ FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are d
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
 
 ### General Setup  
-- Starter: Save in front of the starter you want to select. (This has not been tested to know whether it is generated before the nickname, so use with caution.)
+- Starter: Save in front of the starter you want to select.
 - Gift: Save in front of the NPC that gives you a gift Pokémon, such as Lapras. Use the Game Corner bot for Game Corner prizes.
 - Static Encounter: Save in front of the Pokémon's icon on the overworld. Static encounters are Pokémon that are always in the same place, such as Moltres, Mewtwo, or Deoxys. 
 
