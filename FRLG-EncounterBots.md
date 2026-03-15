@@ -72,5 +72,5 @@ If you want to pause the game's RNG advancements to look at the log, minimize it
 <img width="672" height="374" alt="image" src="https://github.com/user-attachments/assets/1db58b8d-6d76-46ac-9c4f-29a4aff1618c" />
 
 ### Settings  
-- **EncounterFRLG > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 50 ms refresh rate.
+- **EncounterFRLG > MonitorRefreshRate**: Interval in milliseconds to check the global RNG state. This can be set as low as 0 for approximately 15 ms refresh rate.
 - **EncounterFRLG > MaxTotalAdvances**: Maximum total advances allowed before the bot clicks HOME to pause the game.
