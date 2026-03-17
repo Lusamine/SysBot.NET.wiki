@@ -8,7 +8,7 @@ You'll need to compile the program yourself. Since it's open source, it's also f
 If you are using Visual Studio, you can change the branch by going to `Git > Manage Branches`.  
 <img width="210" height="295" alt="image" src="https://github.com/user-attachments/assets/8b0647af-73b4-4832-b95c-9ac0f5313268" />
 
-Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
+Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating. Some of the games not supported on the main program have custom values that you can find on their Wiki page here.
 
 A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Monitor, ZoneID) can be added to the same IP address to run on the same Switch. You may have one encounter bot or trade bot and any number of unique RNG/monitoring bots. Conflicts may still arise with some bot combinations; this is left to the user to manage.
 
