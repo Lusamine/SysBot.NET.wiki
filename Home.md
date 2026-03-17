@@ -3,7 +3,10 @@ This is a fork for extra EncounterBots that may be useful but too niche to add t
 
 See the branch [here](https://github.com/Lusamine/SysBot.NET/tree/moarencounterbots).
 
-You'll need to compile the program yourself. Since it's open source, it's also free for you to make changes.
+You'll need to compile the program yourself. Since it's open source, it's also free for you to make changes. The main Wiki has a guide for [Building the .slnx](https://github.com/kwsch/SysBot.NET/wiki/Building-the-.slnx).
+
+If you are using Visual Studio, you can change the branch by going to `Git > Manage Branches`.  
+<img width="210" height="295" alt="image" src="https://github.com/user-attachments/assets/8b0647af-73b4-4832-b95c-9ac0f5313268" />
 
 Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating.
 
