@@ -7,6 +7,8 @@ FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are d
 ## Reset Bot (EncBotReset)  
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
 
+Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
+
 ### General Setup  
 - Starter: Save in front of the starter you want to select.
 - Gift: Save in front of the NPC that gives you a gift Pokémon, such as Lapras. Use the Game Corner bot for Game Corner prizes.
@@ -21,6 +23,8 @@ This program encounters a single Pokémon and then soft resets the game. Starter
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
 This program buys up to 5 Pokémon from the Game Corner prize shop and checks them versus the criteria in **StopConditions**. It will be up to you to ensure that you have enough coins to purchase the number of Pokémon requested.
+
+Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
 
 ### Settings  
 - **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
