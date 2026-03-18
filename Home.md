@@ -10,9 +10,14 @@ If you are using Visual Studio, you can change the branch by going to `Git > Man
 
 Refer to the official SysBot.NET wiki to [change the Mode](https://github.com/kwsch/SysBot.NET/wiki/Bot-Startup-Details#mode) for the game you are automating. Some of the games not supported on the main program have custom values that you can find on their Wiki page here.
 
+## New Features  
 A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Monitor, ZoneID) can be added to the same IP address to run on the same Switch. You may have one encounter bot or trade bot and any number of unique RNG/monitoring bots. Conflicts may still arise with some bot combinations; this is left to the user to manage.
 
 ![image](https://user-images.githubusercontent.com/30205550/146756040-87cd150d-7eb2-4c7f-be63-fe46959e23bb.png)
+
+## New Settings  
+- **StopConditions > ItemOnly**: Stops if the wild Pokémon is holding an item.
+- **StopConditions > MatchShinyAndItem**: If set to "False," a match will either match the shiny settings or hold an item. If set to "True," a match will be forced to match both the shiny settings and hold an item.
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
