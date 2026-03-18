@@ -4,10 +4,14 @@ To change the program to FRLG mode, open the exe once and close it to generate a
 
 FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are docked when you start the bot, you will no longer be able to use them to control the game until you stop the bot. If you wish to maintain control, such as when using RNG Monitor, you should undock the joycons and let them connect wirelessly before starting the bot. Sometimes, the game will crash when it is closed; this is harmless since you should have saved already.
 
+## RNG Seeding
+Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
+
+You can also change in-game settings for SOUND (STEREO/MONO) or BUTTON MODE (HELP/LR/L=A) for a different assortment of initial seeds if you need to.
+<img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/607381da-dfd5-4505-b885-119e6ecbeaee" />
+
 ## Reset Bot (EncBotReset)  
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
-
-Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
 
 ### General Setup  
 - Starter: Save in front of the starter you want to select.
@@ -23,8 +27,6 @@ Because of how the RNG is seeded, perfect macro behavior will result in hitting 
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
 This program buys up to 5 Pokémon from the Game Corner prize shop and checks them versus the criteria in **StopConditions**. It will be up to you to ensure that you have enough coins to purchase the number of Pokémon requested.
-
-Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
 
 ### Settings  
 - **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
