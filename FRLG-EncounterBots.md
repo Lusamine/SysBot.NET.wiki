@@ -7,7 +7,7 @@ FRLG interacts with sys-botbase and usb-botbase strangely. If your joycons are d
 ## RNG Seeding
 Because of how the RNG is seeded, perfect macro behavior will result in hitting the same Pokémon. By default, all A presses in reset routines vary between 200-800 ms. You can add more time via **RandomTimeSoftReset** and **RandomTimeBeforeEncounter** if you need more variation.
 
-You can also change in-game settings for SOUND (STEREO/MONO) or BUTTON MODE (HELP/LR/L=A) for a different assortment of initial seeds if you need to.
+You can also change in-game settings for SOUND (STEREO/MONO) or BUTTON MODE (HELP/LR/L=A) for a different assortment of initial seeds if you need to.  
 <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/607381da-dfd5-4505-b885-119e6ecbeaee" />
 
 ## Reset Bot (EncBotReset)  
