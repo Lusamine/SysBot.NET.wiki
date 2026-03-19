@@ -17,7 +17,7 @@ A notable change in this fork is that RNG and monitoring bots (CopySeed, RNG Mon
 
 ## New Settings  
 - **StopConditions > ItemOnly**: Stops if the wild Pokémon is holding an item.
-- **StopConditions > MatchShinyAndItem**: If set to "False," a match will either match the shiny settings or hold an item. If set to "True," a match will be forced to match both the shiny settings and hold an item.
+- **StopConditions > AcceptAllShiny**: If set to "True," all shiny Pokémon will be accepted regardless of whether it matches any other criteria.
 
 Every millisecond counts. If you find a way to make any of these routines faster without breaking everything else, feel free to let me know.
 
