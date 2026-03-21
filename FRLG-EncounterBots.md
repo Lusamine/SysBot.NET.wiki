@@ -50,7 +50,7 @@ You should start the bot with your character facing a water tile. The rod you wa
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Roamer Bot (EncBotRoamerRLG)  
-This bot releases the roaming legendary Pokémon repeatedly until it matches the Stop Conditions specified. You must be ready to turn in the Sapphire to Celio to activate the link to Hoenn. Face Celio for this final conversation and save.
+This bot releases the roaming legendary Pokémon repeatedly until it matches the **StopConditions** specified. You must be ready to turn in the Sapphire to Celio to activate the link to Hoenn. Face Celio for this final conversation and save.
 
 ### Settings  
 - **StopConditions**: This will check conditions for shiny, IVs, nature, and species.
