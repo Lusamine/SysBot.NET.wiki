@@ -10,6 +10,12 @@ Because of how the RNG is seeded, perfect macro behavior will result in hitting 
 You can also change in-game settings for SOUND (STEREO/MONO) or BUTTON MODE (HELP/LR/L=A) for a different assortment of initial seeds if you need to.  
 <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/607381da-dfd5-4505-b885-119e6ecbeaee" />
 
+### Settings  
+These settings apply to all bots that soft reset the game between encounters.
+- **EncounterFRLG > RandomTimeSoftReset**: This setting adds extra delay before starting the game to add variability to the initial seed.
+- **EncounterFRLG > RandomTimeBeforeEncounter**: This setting adds extra delay before starting the encounter to add variability to the encountered Pokémon.
+- **EncounterFRLG > LogInitialSeed**: Turn this on to see the initial seed. This can be used to track variability.
+
 ## Reset Bot (EncBotReset)  
 This program encounters a single Pokémon and then soft resets the game. Starter and Gift Pokémon are reset from the party, so ensure that you have at least 1 open party slot.
 
@@ -20,9 +26,6 @@ This program encounters a single Pokémon and then soft resets the game. Starter
 
 ### Settings  
 - **EncounterFRLG > EncounteringType**: Select **StarterFRLG**, **GiftFRLG**, or **StaticFRLG**.
-- **EncounterFRLG > RandomTimeSoftReset**: This setting adds extra delay before starting the game to add variability to the initial seed.
-- **EncounterFRLG > RandomTimeBeforeEncounter**: This setting adds extra delay before starting the encounter to add variability to the encountered Pokémon.
-- **EncounterFRLG > LogInitialSeed**: Turn this on to see the initial seed. This can be used to track variability.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
@@ -31,9 +34,6 @@ This program buys up to 5 Pokémon from the Game Corner prize shop and checks th
 ### Settings  
 - **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
 - **EncounterFRLG > GameCornerNumberToPurchase**: Set this to the number of Pokémon you want the bot to buy. Do not set this higher than the number of Pokémon you can afford or carry.
-- **EncounterFRLG > RandomTimeSoftReset**: This setting adds extra delay before starting the game to add variability to the initial seed.
-- **EncounterFRLG > RandomTimeBeforeEncounter**: This setting adds extra delay before starting the encounter to add variability to the encountered Pokémon.
-- **EncounterFRLG > LogInitialSeed**: Turn this on to see the initial seed. This can be used to track variability.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Wild Encounter Bot (EncBotWildFRLG)  
