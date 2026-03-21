@@ -37,7 +37,7 @@ This program buys up to 5 Pokémon from the Game Corner prize shop and checks th
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Wild Encounter Bot (EncBotWildFRLG)  
-This bot works for both land-based encounters and fishing encounters.
+This bot checks wild Pokémon in both land-based encounters and fishing encounters.
 
 ### Land-Based Encounter Slots (Grass/Dungeons)
 You should start the bot with your character facing down. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving. This allows it to be useful in the Safari Zone and with repel tricks active.
@@ -48,7 +48,6 @@ You should start the bot with your character facing a water tile. The rod you wa
 ### Settings  
 - **EncounterFRLG > EncounteringType**: Select **SlotsFRLG** for grass/dungeon encounter slots or **FishingFRLG** for fishing encounters.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
-
 
 ## Roamer Bot (EncBotRoamerRLG)  
 This bot releases the roaming legendary Pokémon repeatedly until it matches the Stop Conditions specified. You must be ready to turn in the Sapphire to Celio to activate the link to Hoenn. Face Celio for this final conversation and save.
