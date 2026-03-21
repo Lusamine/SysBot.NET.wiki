@@ -26,7 +26,7 @@ This program encounters a single Pokémon and then soft resets the game. Starter
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
-This program buys up to 5 Pokémon from the Game Corner prize shop and checks them versus the criteria in **StopConditions**. It will be up to you to ensure that you have enough coins to purchase the number of Pokémon requested.
+This program buys up to 5 Pokémon from the Game Corner prize shop and checks them versus the criteria in **StopConditions**. It will be up to you to ensure that you have enough coins to purchase the number of Pokémon requested. Face the counter where you can purchase prizes and save.
 
 ### Settings  
 - **EncounterFRLG > GameCornerPrizeToPurchase**: Set this to the Pokémon you want the bot to buy.
@@ -37,12 +37,25 @@ This program buys up to 5 Pokémon from the Game Corner prize shop and checks th
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Wild Encounter Bot (EncBotWildFRLG)  
-This program wiggles in place to trigger wild encounters. You should start the bot with your character facing down. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving. This allows it to be useful in the Safari Zone and with repel tricks active.
+This bot works for both land-based encounters and fishing encounters.
 
-This bot does not currently detect when it is possible to flee, so do not lead Pokémon that will add extra time such as shiny Pokémon or Pokémon with abilities that announce.
+### Land-Based Encounter Slots (Grass/Dungeons)
+You should start the bot with your character facing down. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving. This allows it to be useful in the Safari Zone and with repel tricks active.
+
+### Fishing Encounters
+You should start the bot with your character facing a water tile. The rod you want to use should be registered to SELECT. It will retry until a Pokémon is hooked.
 
 ### Settings  
+- **EncounterFRLG > EncounteringType**: Select **SlotsFRLG** for grass/dungeon encounter slots or **FishingFRLG** for fishing encounters.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
+
+
+## Roamer Bot (EncBotRoamerRLG)  
+This bot releases the roaming legendary Pokémon repeatedly until it matches the Stop Conditions specified. You must be ready to turn in the Sapphire to Celio to activate the link to Hoenn. Face Celio for this final conversation and save.
+
+### Settings  
+- **StopConditions**: This will check conditions for shiny, IVs, nature, and species.
+  - Note that [the roaming Suicune, Raikou, and Entei have glitched IVs](https://glitchcity.wiki/wiki/Roaming_Pok%C3%A9mon_IV_glitch). The HP can be any value, Attack can only be 0-7, and all other IVs must be 0. If you set IV conditions, make sure they are possible.
 
 ## Pickup Farming Bot (EncBotPickupFRLG)  
 This program farms items with Pickup for people who do not want to inject items.
