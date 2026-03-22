@@ -45,7 +45,7 @@ This bot checks wild Pokémon in both land-based encounters and fishing encounte
 You should start the bot with your character facing down. The bot will first wiggle left/right, then switch to up/down after an encounter, and then alternate after that to avoid moving. This allows it to be useful in the Safari Zone and with repel tricks active.
 
 ### Fishing Encounters
-You should start the bot with your character facing a water tile. The rod you want to use should be registered to SELECT. It will retry until a Pokémon is hooked. Do not bring a Pokémon with Surf in your party; this can accidentally trigger the Surf menu.
+You should start the bot with your character facing a water tile. The rod you want to use should be registered to SELECT. It will retry until a Pokémon is hooked. If you are fishing from land, do not bring a Pokémon with Surf in your party; this can accidentally trigger the Surf menu.
 
 ### Settings  
 - **EncounterFRLG > EncounteringType**: Select **SlotsFRLG** for grass/dungeon encounter slots or **FishingFRLG** for fishing encounters.
