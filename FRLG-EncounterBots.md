@@ -23,9 +23,11 @@ This program encounters a single Pokémon and then soft resets the game. Starter
 - Starter: Save in front of the starter you want to select.
 - Gift: Save in front of the NPC that gives you a gift Pokémon, such as Lapras. Use the Game Corner bot for Game Corner prizes.
 - Static Encounter: Save in front of the Pokémon's icon on the overworld. Static encounters are Pokémon that are always in the same place, such as Moltres, Mewtwo, or Deoxys. 
+- Static Ho-Oh Encounter: Save one tile away from spawning Ho-Oh. Face upward. This encounter type is specifically for Navel Rock Ho-Oh; use the "Static Encounter" encounter type for all other static encounters.  
+  <img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/69d61cb4-4db4-4dc2-8ae7-9be2efa88934" />
 
 ### Settings  
-- **EncounterFRLG > EncounteringType**: Select **StarterFRLG**, **GiftFRLG**, or **StaticFRLG**.
+- **EncounterFRLG > EncounteringType**: Select **StarterFRLG**, **GiftFRLG**, **StaticFRLG**, or **StaticHoOhFRLG**.
 - **StopConditions**: Most of the checks will be performed if they exist in FRLG. Settings for Height and Marks should not be used.
 
 ## Game Corner Prize Reset Bot (EncBotGCPrizeResetFRLG)  
@@ -51,6 +53,8 @@ You should start the bot with your character facing a water tile. The rod you wa
 
 ## Roamer Bot (EncBotRoamerRLG)  
 This bot releases the roaming legendary Pokémon repeatedly until it matches the **StopConditions** specified. You must be ready to turn in the Sapphire to Celio to activate the link to Hoenn. Face Celio for this final conversation and save.
+
+<img width="520" height="346" alt="image" src="https://github.com/user-attachments/assets/546aaae1-661c-431b-8797-e89b9c420eec" />
 
 ### Settings  
 - **StopConditions**: This will check conditions for shiny, IVs, nature, and species.
