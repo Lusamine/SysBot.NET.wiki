@@ -70,7 +70,7 @@ Checks RNG states to hunt for overworld legendary bird spawns. This bot can be c
     - Slower Timing (8 second reset): With lure advancements, suggested setting is `69`. Without lure advancements, suggested setting is `40`.
 - **PauseOnBirdMatch**: If enabled, the bot will minimize the game on a bird that spawns so you can catch it. If disabled, the bot will wait for it to spawn, check if it matches `StopConditions` same as Radar Bot, and continue resetting RNG states if no match.
     - If **StopConditions > StopOnSpecies** is set to a bird, it will only pause on that species and radar scan the others if **StopConditions > StopOnAllBirdsLGPE** is set to `True`.
-    - If **StopConditions > StopOnSpecies** is set to `None`, it will pause all birds.
+    - If **StopConditions > StopOnSpecies** is set to `None`, it will pause on all birds.
     - See the examples at the end for other configurations.
 - **ExtraTimeEnterPMC**: Add extra time in milliseconds after entering the Pokémon Center if you get stuck inside.
 - **ExtraTimeExitPMC**: Add extra time in milliseconds after leaving the Pokémon Center if you get stuck outside.
