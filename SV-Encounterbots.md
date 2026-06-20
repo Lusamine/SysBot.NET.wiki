@@ -16,3 +16,4 @@ The date skip routine has a tendency to accidentally change your Switch console 
 
 ### Settings  
 - Use the **StopOnSpecies** and **StopOnForm** (optional) fields to select the Pokémon you want to target. If a target form is not set, then it will not be checked. Set this up before you start the bot. To change to another species/form, you will have to remove the bot and re-add it.
+- **EncounterSV > ScanPaldeaOutbreaks / ScanKitakamiOutbreaks / ScanBlueberryOutbreaks**: Toggles the areas to scan. Disable areas that cannot generate your Pokémon to speed this up.
